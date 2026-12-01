@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0",
-  "report_date": "2026-11-28",
-  "as_of_date": "2026-11-27",
-  "market_data_date": "2026-11-27",
-  "latest_market_data_date": "2026-11-27",
-  "generated_at": "2026-11-28T07:54:57+08:00",
+  "report_date": "2026-12-01",
+  "as_of_date": "2026-11-30",
+  "market_data_date": "2026-11-30",
+  "latest_market_data_date": "2026-11-30",
+  "generated_at": "2026-12-01T14:24:45+08:00",
   "timezone": "Asia/Taipei",
-  "available_trading_days": 341,
+  "available_trading_days": 342,
   "earliest_market_data_date": "2025-06-26",
   "has_126d_history": true,
   "has_252d_history": true,
-  "monthly_ready_count": 1872,
-  "return_6m_ready_count": 1905,
-  "rs_6m_ready_count": 1905,
-  "composite_rs_ready_count": 1905,
-  "htf_ready_count": 1759,
-  "symbol_count": 1931,
+  "monthly_ready_count": 1883,
+  "return_6m_ready_count": 1915,
+  "rs_6m_ready_count": 1915,
+  "composite_rs_ready_count": 1915,
+  "htf_ready_count": 1795,
+  "symbol_count": 1941,
   "symbol_index_ready": true,
   "history_bootstrap_status": "complete",
-  "history_bootstrap_last_success_at": "2026-11-28T07:54:03+08:00",
+  "history_bootstrap_last_success_at": "2026-12-01T14:23:50+08:00",
   "history_bootstrap_errors": [],
   "checks": {
     "latest_market_data_current": true,
@@ -46,26 +46,26 @@
     "history_252d_ready"
   ],
   "enhanced_indicator_completeness": {
-    "complete_symbols": 1883,
-    "incomplete_symbols": 48,
-    "coverage_pct": 97.5142,
+    "complete_symbols": 1905,
+    "incomplete_symbols": 36,
+    "coverage_pct": 98.1453,
     "affects_grading_policy_v1": false
   },
   "htf_structure_completeness": {
-    "complete_symbols": 1759,
-    "incomplete_symbols": 172,
-    "coverage_pct": 91.0927,
+    "complete_symbols": 1795,
+    "incomplete_symbols": 146,
+    "coverage_pct": 92.4781,
     "affects_grading_policy_v1": false
   },
   "episodic_pivot_completeness": {
-    "complete_symbols": 1868,
-    "incomplete_symbols": 63,
-    "coverage_pct": 96.7374,
+    "complete_symbols": 0,
+    "incomplete_symbols": 1941,
+    "coverage_pct": 0.0,
     "independent_scoring": true,
     "breakout_score_reused": false
   },
   "grading_v2_shadow_completeness": {
-    "available_valid_days": 84,
+    "available_valid_days": 85,
     "required_trading_days": 20,
     "has_20d_shadow_history": true,
     "affects_grading_policy_v1": false,
@@ -73,8 +73,8 @@
     "tradeplan_policy": "v1"
   },
   "compact_sizes": {
-    "daily_qullamaggie_source_compact_bytes": 133200,
-    "weekly_qullamaggie_source_compact_bytes": 161197,
+    "daily_qullamaggie_source_compact_bytes": 198652,
+    "weekly_qullamaggie_source_compact_bytes": 187100,
     "limit_bytes": 1048576
   },
   "schedule_switch": {
@@ -86,6 +86,7 @@
   },
   "blocking_reasons": [],
   "warnings": [
+    "MOPS 催化延續性停用或不足；僅可列為人工複核素材。",
     "部分波動或多期間相對強度指標資料不足；新指標僅供研究，不影響正式 v1 分級與排程 gate。",
     "部分 High Tight Flag 結構資料不足；HTF 欄位僅供 v2 policy 研究，不影響正式 v1 分級與排程 gate。",
     "部分 Episodic Pivot 必要歷史或 MOPS 日期驗證不足；對應標的 ep_status=insufficient_data，不得自行補足事件方向或財報驚喜。"

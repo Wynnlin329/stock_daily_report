@@ -1,40 +1,38 @@
-# ChatGPT Weekly Qullamaggie Source: 2026-11-27
+# ChatGPT Weekly Qullamaggie Source: 2026-11-30
 
 本資料包僅供 ChatGPT 排程週度複盤與觀察名單研究，不構成交易建議。
 
 ## 本週資料日期
-- dates: ['2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27']
+- dates: ['2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27', '2026-11-30']
 
 ## 缺失日期
 - missing_dates: []
 
 ## 本週 Setup 統計
-- counts: {'breakout': 0, 'episodic_pivot': 15, 'anticipation': 32, 'extended_watch': 30, 'failed_breakout': 12, 'insufficient_data': 250}
+- counts: {'breakout': 0, 'episodic_pivot': 15, 'anticipation': 33, 'extended_watch': 50, 'failed_breakout': 12, 'insufficient_data': 250}
 
 ## 重複出現候選
 - 6199 天品 setup=anticipation score=60
-- 2254 巨鎧精密-創 setup=anticipation score=65
+- 2254 巨鎧精密-創 setup=anticipation score=55
 - 2412 中華電 setup=anticipation score=50
-- 1477 聚陽 setup=extended_watch score=65
-- 2597 潤弘 setup=failed_breakout score=60
-- 5457 宣德 setup=extended_watch score=45
-- 2207 和泰車 setup=anticipation score=55
-- 3293 鈊象 setup=anticipation score=45
-- 2633 台灣高鐵 setup=anticipation score=60
+- 1477 聚陽 setup=failed_breakout score=60
+- 2207 和泰車 setup=extended_watch score=70
+- 3293 鈊象 setup=anticipation score=60
+- 2633 台灣高鐵 setup=anticipation score=35
 - 2756 聯發國際 setup=extended_watch score=55
-- 5522 遠雄 setup=anticipation score=50
-- 6614 資拓宏宇 setup=failed_breakout score=30
-- 7765 中華資安 setup=extended_watch score=60
-- 7584 樂意 setup=failed_breakout score=30
+- 2597 潤弘 setup=failed_breakout score=60
+- 5457 宣德 setup=extended_watch score=55
+- 3310 佳穎 setup=failed_breakout score=40
+- 2610 華航 setup=anticipation score=55
 - 6904 伯鑫 setup=failed_breakout score=35
+- 2618 長榮航 setup=extended_watch score=70
 - 6782 視陽 setup=extended_watch score=70
 - 3285 微端 setup=failed_breakout score=35
-- 3310 佳穎 setup=extended_watch score=55
+- 6190 萬泰科 setup=extended_watch score=50
+- 6908 宏碁遊戲-創 setup=extended_watch score=35
 
 ## 本週 Breakout / Failed Breakout
 - 無
-- 7765 中華資安 setup=failed_breakout score=45
-- 7584 樂意 setup=failed_breakout score=45
 - 6782 視陽 setup=failed_breakout score=60
 - 5478 智冠 setup=failed_breakout score=55
 - 8415 大國鋼 setup=failed_breakout score=50
@@ -45,28 +43,30 @@
 - 2597 潤弘 setup=failed_breakout score=60
 - 6904 伯鑫 setup=failed_breakout score=35
 - 3285 微端 setup=failed_breakout score=35
+- 1477 聚陽 setup=failed_breakout score=60
+- 3310 佳穎 setup=failed_breakout score=40
 
 ## 下週 Watchlist Candidates
 - 6199 天品 setup=anticipation score=60
-- 2254 巨鎧精密-創 setup=anticipation score=65
+- 2254 巨鎧精密-創 setup=anticipation score=55
 - 2412 中華電 setup=anticipation score=50
-- 1477 聚陽 setup=extended_watch score=65
-- 2597 潤弘 setup=failed_breakout score=60
-- 5457 宣德 setup=extended_watch score=45
-- 2207 和泰車 setup=anticipation score=55
-- 3293 鈊象 setup=anticipation score=45
-- 2633 台灣高鐵 setup=anticipation score=60
+- 1477 聚陽 setup=failed_breakout score=60
+- 2207 和泰車 setup=extended_watch score=70
+- 3293 鈊象 setup=anticipation score=60
+- 2633 台灣高鐵 setup=anticipation score=35
 - 2756 聯發國際 setup=extended_watch score=55
-- 5522 遠雄 setup=anticipation score=50
-- 6614 資拓宏宇 setup=failed_breakout score=30
-- 7765 中華資安 setup=extended_watch score=60
-- 7584 樂意 setup=failed_breakout score=30
+- 2597 潤弘 setup=failed_breakout score=60
+- 5457 宣德 setup=extended_watch score=55
+- 3310 佳穎 setup=failed_breakout score=40
+- 2610 華航 setup=anticipation score=55
 - 6904 伯鑫 setup=failed_breakout score=35
+- 2618 長榮航 setup=extended_watch score=70
 - 6782 視陽 setup=extended_watch score=70
 - 3285 微端 setup=failed_breakout score=35
-- 3310 佳穎 setup=extended_watch score=55
-- 6152 百一 setup=episodic_pivot score=100
-- 6190 萬泰科 setup=episodic_pivot score=100
+- 6190 萬泰科 setup=extended_watch score=50
+- 6908 宏碁遊戲-創 setup=extended_watch score=35
+- 2548 華固 setup=anticipation score=50
+- 1808 潤隆 setup=extended_watch score=65
 
 ## Weekly Review Gate
 - gate: {'can_generate_weekly_review': True, 'reason': []}
