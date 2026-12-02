@@ -1,43 +1,43 @@
-# ChatGPT Daily Qullamaggie Source: 2026-12-01
+# ChatGPT Daily Qullamaggie Source: 2026-12-02
 
 本資料包僅供 ChatGPT 排程研究與人工複核，不構成交易建議。
 
 ## 資料日期與 Freshness
-- data_freshness: {'report_date': '2026-12-01', 'as_of_date': '2026-11-30', 'market_data_date': '2026-11-30', 'expected_market_data_date': '2026-11-30', 'latest_market_data_date': '2026-11-30', 'is_latest_trading_data_current': True, 'reason': 'Latest trading data is current'}
+- data_freshness: {'report_date': '2026-12-02', 'as_of_date': '2026-12-01', 'market_data_date': '2026-12-01', 'expected_market_data_date': '2026-12-01', 'latest_market_data_date': '2026-12-01', 'is_latest_trading_data_current': True, 'reason': 'Latest trading data is current'}
 
 ## Scan Readiness
-- scan_readiness: {'can_run_technical_scan': True, 'can_run_qullamaggie_scan': True, 'can_generate_new_paper_trade_candidate': True, 'can_use_institutional_confirmation': True, 'can_use_margin_short_risk': True, 'can_use_mops_catalyst': False, 'reasons': []}
+- scan_readiness: {'can_run_technical_scan': True, 'can_run_qullamaggie_scan': True, 'can_generate_new_paper_trade_candidate': True, 'can_use_institutional_confirmation': True, 'can_use_margin_short_risk': True, 'can_use_mops_catalyst': True, 'reasons': []}
 
 ## Qullamaggie Market Regime
-- market_regime: {'status': 'risk_off', 'score': 0, 'reasons': ['benchmark regime=risk_off'], 'risk_notes': [], 'metrics': {'listed': {'close': 41119.55, 'ma20': 40671.348, 'ma50': 44740.7854, 'return_20d_pct': -8.4608}, 'otc': {'close': 303.09, 'ma20': 309.621, 'ma50': 367.21, 'return_20d_pct': -17.9152}}}
+- market_regime: {'status': 'neutral', 'score': 8, 'reasons': ['benchmark regime=neutral'], 'risk_notes': [], 'metrics': {'listed': {'close': 41540.04, 'ma20': 40582.973, 'ma50': 44661.3564, 'return_20d_pct': -4.0813}, 'otc': {'close': 317.46, 'ma20': 308.218, 'ma50': 365.7846, 'return_20d_pct': -8.1211}}}
 
 ## Setup Counts
-- setup_counts: {'breakout': 0, 'episodic_pivot': 0, 'anticipation': 7, 'extended_watch': 22, 'failed_breakout': 2, 'insufficient_data': 50}
+- setup_counts: {'breakout': 0, 'episodic_pivot': 0, 'anticipation': 6, 'extended_watch': 29, 'failed_breakout': 8, 'insufficient_data': 50}
 
 ## Top Candidates
-- 6199 天品 setup=anticipation score=60
-- 3293 鈊象 setup=anticipation score=60
-- 2254 巨鎧精密-創 setup=anticipation score=55
-- 2610 華航 setup=anticipation score=55
-- 2412 中華電 setup=anticipation score=50
-- 2548 華固 setup=anticipation score=50
-- 2633 台灣高鐵 setup=anticipation score=35
-- 2618 長榮航 setup=extended_watch score=70
-- 2207 和泰車 setup=extended_watch score=70
-- 1808 潤隆 setup=extended_watch score=65
-- 3609 三一東林 setup=extended_watch score=60
-- 5457 宣德 setup=extended_watch score=55
-- 2756 聯發國際 setup=extended_watch score=55
-- 2413 環科 setup=extended_watch score=50
-- 3715 定穎投控 setup=extended_watch score=50
-- 6667 信紘科 setup=extended_watch score=50
-- 3491 昇達科 setup=extended_watch score=50
-- 6190 萬泰科 setup=extended_watch score=50
-- 7717 萊德光電-KY setup=extended_watch score=45
-- 3685 元創精密 setup=extended_watch score=45
+- 2254 巨鎧精密-創 setup=anticipation score=68
+- 1477 聚陽 setup=anticipation score=63
+- 6670 復盛應用 setup=anticipation score=63
+- 2618 長榮航 setup=anticipation score=53
+- 2412 中華電 setup=anticipation score=48
+- 2633 台灣高鐵 setup=anticipation score=38
+- 2597 潤弘 setup=extended_watch score=83
+- 2453 凌群 setup=extended_watch score=78
+- 8415 大國鋼 setup=extended_watch score=78
+- 6199 天品 setup=extended_watch score=73
+- 6782 視陽 setup=extended_watch score=73
+- 6146 耕興 setup=extended_watch score=73
+- 5601 台聯櫃 setup=extended_watch score=73
+- 2355 敬鵬 setup=extended_watch score=68
+- 6870 騰雲 setup=extended_watch score=68
+- 7765 中華資安 setup=extended_watch score=68
+- 3715 定穎投控 setup=extended_watch score=68
+- 3293 鈊象 setup=extended_watch score=68
+- 8432 東生華 setup=extended_watch score=68
+- 7717 萊德光電-KY setup=extended_watch score=63
 
 ## Paper Trading Decision Gate
-- gate: {'can_create_new_simulated_buy_candidate': True, 'reason': ['MOPS 不可用或歷史不足，僅停用事件延續性判斷'], 'allowed_actions': ['可產生資料狀態報告', '可產生候選股研究清單', '可更新觀察名單'], 'blocked_actions': []}
+- gate: {'can_create_new_simulated_buy_candidate': True, 'reason': [], 'allowed_actions': ['可產生資料狀態報告', '可產生候選股研究清單', '可更新觀察名單', '可做 MOPS 事件人工複核'], 'blocked_actions': []}
 
 ## Disabled Sections
 - 無
