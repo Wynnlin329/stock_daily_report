@@ -1,41 +1,40 @@
-# ChatGPT Weekly Qullamaggie Source: 2026-12-01
+# ChatGPT Weekly Qullamaggie Source: 2026-12-03
 
 本資料包僅供 ChatGPT 排程週度複盤與觀察名單研究，不構成交易建議。
 
 ## 本週資料日期
-- dates: ['2026-11-25', '2026-11-26', '2026-11-27', '2026-11-30', '2026-12-01']
+- dates: ['2026-11-26', '2026-11-27', '2026-11-30', '2026-12-01', '2026-12-03']
 
 ## 缺失日期
 - missing_dates: []
 
 ## 本週 Setup 統計
-- counts: {'breakout': 0, 'episodic_pivot': 9, 'anticipation': 29, 'extended_watch': 71, 'failed_breakout': 14, 'insufficient_data': 250}
+- counts: {'breakout': 0, 'episodic_pivot': 9, 'anticipation': 29, 'extended_watch': 112, 'failed_breakout': 26, 'insufficient_data': 250}
 
 ## 重複出現候選
-- 6199 天品 setup=extended_watch score=73
 - 2254 巨鎧精密-創 setup=anticipation score=68
+- 6199 天品 setup=extended_watch score=73
+- 3293 鈊象 setup=anticipation score=58
+- 1477 聚陽 setup=extended_watch score=73
 - 2412 中華電 setup=anticipation score=48
-- 1477 聚陽 setup=anticipation score=63
-- 2633 台灣高鐵 setup=anticipation score=38
-- 3293 鈊象 setup=extended_watch score=68
-- 2597 潤弘 setup=extended_watch score=83
+- 5457 宣德 setup=failed_breakout score=53
+- 6908 宏碁遊戲-創 setup=failed_breakout score=43
 - 2207 和泰車 setup=extended_watch score=70
+- 5601 台聯櫃 setup=failed_breakout score=58
 - 2756 聯發國際 setup=extended_watch score=55
 - 3310 佳穎 setup=failed_breakout score=40
-- 5457 宣德 setup=failed_breakout score=53
-- 6908 宏碁遊戲-創 setup=extended_watch score=43
-- 7765 中華資安 setup=extended_watch score=68
-- 3285 微端 setup=failed_breakout score=35
-- 6782 視陽 setup=extended_watch score=73
-- 8432 東生華 setup=extended_watch score=68
-- 5601 台聯櫃 setup=extended_watch score=73
-- 6190 萬泰科 setup=extended_watch score=50
-- 2618 長榮航 setup=anticipation score=53
+- 2597 潤弘 setup=extended_watch score=83
+- 6190 萬泰科 setup=episodic_pivot score=100
+- 2633 台灣高鐵 setup=anticipation score=38
 - 1808 潤隆 setup=extended_watch score=63
+- 3609 三一東林 setup=extended_watch score=58
+- 3715 定穎投控 setup=extended_watch score=73
+- 3491 昇達科 setup=extended_watch score=73
+- 7717 萊德光電-KY setup=failed_breakout score=58
+- 3285 微端 setup=failed_breakout score=35
 
 ## 本週 Breakout / Failed Breakout
 - 無
-- 6925 意藍 setup=failed_breakout score=50
 - 2597 潤弘 setup=failed_breakout score=60
 - 6904 伯鑫 setup=failed_breakout score=35
 - 3285 微端 setup=failed_breakout score=35
@@ -49,28 +48,35 @@
 - 6655 科定 setup=failed_breakout score=58
 - 2413 環科 setup=failed_breakout score=53
 - 5457 宣德 setup=failed_breakout score=53
+- 6670 復盛應用 setup=failed_breakout score=68
+- 7767 仁大資訊 setup=failed_breakout score=63
+- 5490 同亨 setup=failed_breakout score=63
+- 6140 訊達 setup=failed_breakout score=58
+- 7717 萊德光電-KY setup=failed_breakout score=58
+- 5601 台聯櫃 setup=failed_breakout score=58
+- 8176 智捷 setup=failed_breakout score=58
 
 ## 下週 Watchlist Candidates
-- 6199 天品 setup=extended_watch score=73
 - 2254 巨鎧精密-創 setup=anticipation score=68
+- 6199 天品 setup=extended_watch score=73
+- 3293 鈊象 setup=anticipation score=58
+- 1477 聚陽 setup=extended_watch score=73
 - 2412 中華電 setup=anticipation score=48
-- 1477 聚陽 setup=anticipation score=63
-- 2633 台灣高鐵 setup=anticipation score=38
-- 3293 鈊象 setup=extended_watch score=68
-- 2597 潤弘 setup=extended_watch score=83
+- 5457 宣德 setup=failed_breakout score=53
+- 6908 宏碁遊戲-創 setup=failed_breakout score=43
 - 2207 和泰車 setup=extended_watch score=70
+- 5601 台聯櫃 setup=failed_breakout score=58
 - 2756 聯發國際 setup=extended_watch score=55
 - 3310 佳穎 setup=failed_breakout score=40
-- 5457 宣德 setup=failed_breakout score=53
-- 6908 宏碁遊戲-創 setup=extended_watch score=43
-- 7765 中華資安 setup=extended_watch score=68
-- 3285 微端 setup=failed_breakout score=35
-- 6782 視陽 setup=extended_watch score=73
-- 8432 東生華 setup=extended_watch score=68
-- 5601 台聯櫃 setup=extended_watch score=73
-- 6190 萬泰科 setup=extended_watch score=50
-- 2618 長榮航 setup=anticipation score=53
+- 2597 潤弘 setup=extended_watch score=83
+- 6190 萬泰科 setup=episodic_pivot score=100
+- 2633 台灣高鐵 setup=anticipation score=38
 - 1808 潤隆 setup=extended_watch score=63
+- 3609 三一東林 setup=extended_watch score=58
+- 3715 定穎投控 setup=extended_watch score=73
+- 3491 昇達科 setup=extended_watch score=73
+- 7717 萊德光電-KY setup=failed_breakout score=58
+- 3285 微端 setup=failed_breakout score=35
 
 ## Weekly Review Gate
 - gate: {'can_generate_weekly_review': True, 'reason': []}
