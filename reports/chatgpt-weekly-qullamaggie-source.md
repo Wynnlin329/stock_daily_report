@@ -1,42 +1,40 @@
-# ChatGPT Weekly Qullamaggie Source: 2026-12-07
+# ChatGPT Weekly Qullamaggie Source: 2026-12-08
 
 本資料包僅供 ChatGPT 排程週度複盤與觀察名單研究，不構成交易建議。
 
 ## 本週資料日期
-- dates: ['2026-11-30', '2026-12-01', '2026-12-03', '2026-12-04', '2026-12-07']
+- dates: ['2026-12-01', '2026-12-03', '2026-12-04', '2026-12-07', '2026-12-08']
 
 ## 缺失日期
 - missing_dates: []
 
 ## 本週 Setup 統計
-- counts: {'breakout': 0, 'episodic_pivot': 7, 'anticipation': 27, 'extended_watch': 151, 'failed_breakout': 43, 'insufficient_data': 250}
+- counts: {'breakout': 0, 'episodic_pivot': 10, 'anticipation': 23, 'extended_watch': 162, 'failed_breakout': 43, 'insufficient_data': 250}
 
 ## 重複出現候選
-- 6199 天品 setup=extended_watch score=65
-- 3293 鈊象 setup=anticipation score=50
-- 2254 巨鎧精密-創 setup=anticipation score=60
-- 2548 華固 setup=anticipation score=60
-- 3609 三一東林 setup=failed_breakout score=48
+- 2254 巨鎧精密-創 setup=extended_watch score=65
+- 6199 天品 setup=extended_watch score=70
+- 3293 鈊象 setup=anticipation score=65
 - 7765 中華資安 setup=failed_breakout score=40
 - 6614 資拓宏宇 setup=failed_breakout score=45
-- 2412 中華電 setup=anticipation score=65
-- 1808 潤隆 setup=extended_watch score=63
-- 5457 宣德 setup=failed_breakout score=53
-- 3715 定穎投控 setup=extended_watch score=73
-- 3491 昇達科 setup=extended_watch score=73
-- 6190 萬泰科 setup=failed_breakout score=53
-- 7717 萊德光電-KY setup=failed_breakout score=58
-- 6955 邦睿生技-創 setup=extended_watch score=50
-- 6908 宏碁遊戲-創 setup=failed_breakout score=43
-- 1477 聚陽 setup=extended_watch score=73
+- 2548 華固 setup=extended_watch score=75
+- 4198 欣大健康 setup=episodic_pivot score=100
+- 5490 同亨 setup=extended_watch score=50
+- 6590 普鴻 setup=extended_watch score=50
+- 1477 聚陽 setup=extended_watch score=65
+- 2412 中華電 setup=anticipation score=50
 - 2453 凌群 setup=failed_breakout score=58
 - 8415 大國鋼 setup=extended_watch score=68
 - 2355 敬鵬 setup=failed_breakout score=53
+- 6870 騰雲 setup=failed_breakout score=58
+- 7689 大鵬科CLMX setup=extended_watch score=35
+- 3609 三一東林 setup=failed_breakout score=48
+- 3227 原相 setup=anticipation score=55
+- 2471 資通 setup=failed_breakout score=45
+- 6690 安碁資訊 setup=extended_watch score=60
 
 ## 本週 Breakout / Failed Breakout
 - 無
-- 1477 聚陽 setup=failed_breakout score=60
-- 3310 佳穎 setup=failed_breakout score=40
 - 3004 豐達科 setup=failed_breakout score=78
 - 3491 昇達科 setup=failed_breakout score=63
 - 3609 三一東林 setup=failed_breakout score=63
@@ -55,28 +53,30 @@
 - 4173 久裕 setup=failed_breakout score=58
 - 8099 大世科 setup=failed_breakout score=53
 - 5457 宣德 setup=failed_breakout score=53
+- 4744 皇將 setup=failed_breakout score=48
+- 6590 普鴻 setup=failed_breakout score=43
 
 ## 下週 Watchlist Candidates
-- 6199 天品 setup=extended_watch score=65
-- 3293 鈊象 setup=anticipation score=50
-- 2254 巨鎧精密-創 setup=anticipation score=60
-- 2548 華固 setup=anticipation score=60
-- 3609 三一東林 setup=failed_breakout score=48
+- 2254 巨鎧精密-創 setup=extended_watch score=65
+- 6199 天品 setup=extended_watch score=70
+- 3293 鈊象 setup=anticipation score=65
 - 7765 中華資安 setup=failed_breakout score=40
 - 6614 資拓宏宇 setup=failed_breakout score=45
-- 2412 中華電 setup=anticipation score=65
-- 1808 潤隆 setup=extended_watch score=63
-- 5457 宣德 setup=failed_breakout score=53
-- 3715 定穎投控 setup=extended_watch score=73
-- 3491 昇達科 setup=extended_watch score=73
-- 6190 萬泰科 setup=failed_breakout score=53
-- 7717 萊德光電-KY setup=failed_breakout score=58
-- 6955 邦睿生技-創 setup=extended_watch score=50
-- 6908 宏碁遊戲-創 setup=failed_breakout score=43
-- 1477 聚陽 setup=extended_watch score=73
+- 2548 華固 setup=extended_watch score=75
+- 4198 欣大健康 setup=episodic_pivot score=100
+- 5490 同亨 setup=extended_watch score=50
+- 6590 普鴻 setup=extended_watch score=50
+- 1477 聚陽 setup=extended_watch score=65
+- 2412 中華電 setup=anticipation score=50
 - 2453 凌群 setup=failed_breakout score=58
 - 8415 大國鋼 setup=extended_watch score=68
 - 2355 敬鵬 setup=failed_breakout score=53
+- 6870 騰雲 setup=failed_breakout score=58
+- 7689 大鵬科CLMX setup=extended_watch score=35
+- 3609 三一東林 setup=failed_breakout score=48
+- 3227 原相 setup=anticipation score=55
+- 2471 資通 setup=failed_breakout score=45
+- 6690 安碁資訊 setup=extended_watch score=60
 
 ## Weekly Review Gate
 - gate: {'can_generate_weekly_review': True, 'reason': []}
