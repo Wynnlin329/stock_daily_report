@@ -1,40 +1,40 @@
-# ChatGPT Daily Qullamaggie Source: 2026-12-09
+# ChatGPT Daily Qullamaggie Source: 2026-12-10
 
 本資料包僅供 ChatGPT 排程研究與人工複核，不構成交易建議。
 
 ## 資料日期與 Freshness
-- data_freshness: {'report_date': '2026-12-09', 'as_of_date': '2026-12-08', 'market_data_date': '2026-12-08', 'expected_market_data_date': '2026-12-08', 'latest_market_data_date': '2026-12-08', 'is_latest_trading_data_current': True, 'reason': 'Latest trading data is current'}
+- data_freshness: {'report_date': '2026-12-10', 'as_of_date': '2026-12-09', 'market_data_date': '2026-12-09', 'expected_market_data_date': '2026-12-09', 'latest_market_data_date': '2026-12-09', 'is_latest_trading_data_current': True, 'reason': 'Latest trading data is current'}
 
 ## Scan Readiness
 - scan_readiness: {'can_run_technical_scan': True, 'can_run_qullamaggie_scan': True, 'can_generate_new_paper_trade_candidate': True, 'can_use_institutional_confirmation': True, 'can_use_margin_short_risk': True, 'can_use_mops_catalyst': True, 'reasons': []}
 
 ## Qullamaggie Market Regime
-- market_regime: {'status': 'risk_off', 'score': 0, 'reasons': ['benchmark regime=risk_off'], 'risk_notes': [], 'metrics': {'listed': {'close': 38976.81, 'ma20': 40332.1065, 'ma50': 44138.0194, 'return_20d_pct': -6.4445}, 'otc': {'close': 304.39, 'ma20': 306.037, 'ma50': 358.2788, 'return_20d_pct': -5.4601}}}
+- market_regime: {'status': 'risk_off', 'score': 0, 'reasons': ['benchmark regime=risk_off'], 'risk_notes': [], 'metrics': {'listed': {'close': 38633.29, 'ma20': 40128.175, 'ma50': 43954.6818, 'return_20d_pct': -9.5492}, 'otc': {'close': 302.13, 'ma20': 304.495, 'ma50': 356.018, 'return_20d_pct': -9.2621}}}
 
 ## Setup Counts
-- setup_counts: {'breakout': 0, 'episodic_pivot': 3, 'anticipation': 3, 'extended_watch': 33, 'failed_breakout': 2, 'insufficient_data': 50}
+- setup_counts: {'breakout': 0, 'episodic_pivot': 2, 'anticipation': 6, 'extended_watch': 27, 'failed_breakout': 4, 'insufficient_data': 50}
 
 ## Top Candidates
+- 8488 吉源-KY setup=episodic_pivot score=100
 - 4198 欣大健康 setup=episodic_pivot score=100
-- 2405 輔信 setup=episodic_pivot score=100
-- 7721 微程式 setup=episodic_pivot score=100
-- 3293 鈊象 setup=anticipation score=65
+- 2412 中華電 setup=anticipation score=65
+- 2603 長榮 setup=anticipation score=60
+- 2548 華固 setup=anticipation score=60
+- 3293 鈊象 setup=anticipation score=60
+- 1476 儒鴻 setup=anticipation score=55
 - 3227 原相 setup=anticipation score=55
-- 2412 中華電 setup=anticipation score=50
-- 2548 華固 setup=extended_watch score=75
-- 6199 天品 setup=extended_watch score=70
-- 1476 儒鴻 setup=extended_watch score=70
-- 2254 巨鎧精密-創 setup=extended_watch score=65
-- 1477 聚陽 setup=extended_watch score=65
-- 1259 安心 setup=extended_watch score=65
+- 2254 巨鎧精密-創 setup=extended_watch score=70
+- 6199 天品 setup=extended_watch score=65
+- 6782 視陽 setup=extended_watch score=65
+- 5548 安倉 setup=extended_watch score=65
+- 4174 浩鼎 setup=extended_watch score=60
+- 6957 裕慶-KY setup=extended_watch score=60
+- 6690 安碁資訊 setup=extended_watch score=60
+- 5490 同亨 setup=extended_watch score=60
 - 1229 聯華 setup=extended_watch score=60
-- 8050 廣積 setup=extended_watch score=60
-- 5521 工信 setup=extended_watch score=55
-- 2501 國建 setup=extended_watch score=55
-- 6245 立端 setup=extended_watch score=50
-- 5490 同亨 setup=extended_watch score=50
-- 3529 力旺 setup=extended_watch score=50
-- 2395 研華 setup=extended_watch score=50
+- 6590 普鴻 setup=extended_watch score=60
+- 2321 東訊 setup=extended_watch score=60
+- 1259 安心 setup=extended_watch score=55
 
 ## Paper Trading Decision Gate
 - gate: {'can_create_new_simulated_buy_candidate': True, 'reason': [], 'allowed_actions': ['可產生資料狀態報告', '可產生候選股研究清單', '可更新觀察名單', '可做 MOPS 事件人工複核'], 'blocked_actions': []}
