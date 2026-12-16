@@ -1,42 +1,40 @@
-# ChatGPT Weekly Qullamaggie Source: 2026-12-14
+# ChatGPT Weekly Qullamaggie Source: 2026-12-15
 
 本資料包僅供 ChatGPT 排程週度複盤與觀察名單研究，不構成交易建議。
 
 ## 本週資料日期
-- dates: ['2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14']
+- dates: ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15']
 
 ## 缺失日期
 - missing_dates: []
 
 ## 本週 Setup 統計
-- counts: {'breakout': 0, 'episodic_pivot': 21, 'anticipation': 29, 'extended_watch': 159, 'failed_breakout': 28, 'insufficient_data': 250}
+- counts: {'breakout': 0, 'episodic_pivot': 23, 'anticipation': 32, 'extended_watch': 151, 'failed_breakout': 35, 'insufficient_data': 250}
 
 ## 重複出現候選
-- 2412 中華電 setup=anticipation score=65
+- 2412 中華電 setup=extended_watch score=75
 - 2548 華固 setup=anticipation score=60
+- 2254 巨鎧精密-創 setup=anticipation score=55
 - 6199 天品 setup=anticipation score=60
+- 4198 欣大健康 setup=extended_watch score=40
 - 1476 儒鴻 setup=anticipation score=60
-- 2254 巨鎧精密-創 setup=extended_watch score=70
-- 1259 安心 setup=extended_watch score=55
-- 6590 普鴻 setup=extended_watch score=65
-- 1591 駿吉-KY setup=failed_breakout score=40
-- 5258 虹堡 setup=extended_watch score=55
-- 4198 欣大健康 setup=extended_watch score=50
-- 1229 聯華 setup=anticipation score=55
-- 5490 同亨 setup=extended_watch score=60
-- 3051 力特 setup=failed_breakout score=45
 - 4174 浩鼎 setup=extended_watch score=60
+- 6690 安碁資訊 setup=extended_watch score=55
+- 6590 普鴻 setup=extended_watch score=65
+- 1259 安心 setup=extended_watch score=55
 - 6865 偉康科技 setup=extended_watch score=55
-- 3293 鈊象 setup=failed_breakout score=65
-- 3227 原相 setup=anticipation score=55
-- 3529 力旺 setup=extended_watch score=50
-- 3685 元創精密 setup=extended_watch score=50
-- 6690 安碁資訊 setup=extended_watch score=65
+- 5258 虹堡 setup=extended_watch score=55
+- 1591 駿吉-KY setup=failed_breakout score=40
+- 4105 東洋 setup=anticipation score=60
+- 8272 全景軟體 setup=failed_breakout score=50
+- 7714 創泓科技 setup=extended_watch score=60
+- 6752 叡揚 setup=failed_breakout score=40
+- 5490 同亨 setup=extended_watch score=60
+- 1229 聯華 setup=anticipation score=55
+- 3051 力特 setup=failed_breakout score=45
 
 ## 本週 Breakout / Failed Breakout
 - 無
-- 6593 台灣銘板 setup=failed_breakout score=55
-- 3310 佳穎 setup=failed_breakout score=45
 - 6918 愛派司 setup=failed_breakout score=55
 - 8099 大世科 setup=failed_breakout score=50
 - 6140 訊達 setup=failed_breakout score=45
@@ -55,28 +53,30 @@
 - 7765 中華資安 setup=failed_breakout score=45
 - 3051 力特 setup=failed_breakout score=45
 - 7714 創泓科技 setup=failed_breakout score=45
+- 2849 安泰銀 setup=failed_breakout score=45
+- 5523 豐謙 setup=failed_breakout score=40
 
 ## 下週 Watchlist Candidates
-- 2412 中華電 setup=anticipation score=65
+- 2412 中華電 setup=extended_watch score=75
 - 2548 華固 setup=anticipation score=60
+- 2254 巨鎧精密-創 setup=anticipation score=55
 - 6199 天品 setup=anticipation score=60
+- 4198 欣大健康 setup=extended_watch score=40
 - 1476 儒鴻 setup=anticipation score=60
-- 2254 巨鎧精密-創 setup=extended_watch score=70
-- 1259 安心 setup=extended_watch score=55
-- 6590 普鴻 setup=extended_watch score=65
-- 1591 駿吉-KY setup=failed_breakout score=40
-- 5258 虹堡 setup=extended_watch score=55
-- 4198 欣大健康 setup=extended_watch score=50
-- 1229 聯華 setup=anticipation score=55
-- 5490 同亨 setup=extended_watch score=60
-- 3051 力特 setup=failed_breakout score=45
 - 4174 浩鼎 setup=extended_watch score=60
+- 6690 安碁資訊 setup=extended_watch score=55
+- 6590 普鴻 setup=extended_watch score=65
+- 1259 安心 setup=extended_watch score=55
 - 6865 偉康科技 setup=extended_watch score=55
-- 3293 鈊象 setup=failed_breakout score=65
-- 3227 原相 setup=anticipation score=55
-- 3529 力旺 setup=extended_watch score=50
-- 3685 元創精密 setup=extended_watch score=50
-- 6690 安碁資訊 setup=extended_watch score=65
+- 5258 虹堡 setup=extended_watch score=55
+- 1591 駿吉-KY setup=failed_breakout score=40
+- 4105 東洋 setup=anticipation score=60
+- 8272 全景軟體 setup=failed_breakout score=50
+- 7714 創泓科技 setup=extended_watch score=60
+- 6752 叡揚 setup=failed_breakout score=40
+- 5490 同亨 setup=extended_watch score=60
+- 1229 聯華 setup=anticipation score=55
+- 3051 力特 setup=failed_breakout score=45
 
 ## Weekly Review Gate
 - gate: {'can_generate_weekly_review': True, 'reason': []}
