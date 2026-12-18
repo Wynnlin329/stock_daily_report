@@ -1,50 +1,40 @@
-# ChatGPT Weekly Qullamaggie Source: 2026-12-17
+# ChatGPT Weekly Qullamaggie Source: 2026-12-18
 
 本資料包僅供 ChatGPT 排程週度複盤與觀察名單研究，不構成交易建議。
 
 ## 本週資料日期
-- dates: ['2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17']
+- dates: ['2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18']
 
 ## 缺失日期
 - missing_dates: []
 
 ## 本週 Setup 統計
-- counts: {'breakout': 0, 'episodic_pivot': 25, 'anticipation': 36, 'extended_watch': 155, 'failed_breakout': 43, 'insufficient_data': 250}
+- counts: {'breakout': 0, 'episodic_pivot': 45, 'anticipation': 36, 'extended_watch': 184, 'failed_breakout': 56, 'insufficient_data': 250}
 
 ## 重複出現候選
-- 6199 天品 setup=anticipation score=60
-- 2412 中華電 setup=anticipation score=65
-- 2254 巨鎧精密-創 setup=extended_watch score=65
-- 2548 華固 setup=anticipation score=65
-- 1476 儒鴻 setup=anticipation score=60
-- 2207 和泰車 setup=anticipation score=60
-- 6241 鑫永洋 setup=extended_watch score=45
-- 4105 東洋 setup=extended_watch score=70
-- 8272 全景軟體 setup=extended_watch score=70
-- 7714 創泓科技 setup=failed_breakout score=50
+- 2412 中華電 setup=anticipation score=73
+- 6199 天品 setup=anticipation score=63
+- 2548 華固 setup=failed_breakout score=73
+- 2254 巨鎧精密-創 setup=extended_watch score=73
+- 1476 儒鴻 setup=anticipation score=63
+- 2207 和泰車 setup=anticipation score=68
+- 8272 全景軟體 setup=extended_watch score=68
+- 5490 同亨 setup=extended_watch score=58
+- 3704 合勤控 setup=failed_breakout score=53
+- 7823 奧義賽博-KY創 setup=episodic_pivot score=100
 - 3158 嘉實 setup=failed_breakout score=55
+- 6241 鑫永洋 setup=extended_watch score=63
 - 7717 萊德光電-KY setup=failed_breakout score=55
-- 1229 聯華 setup=anticipation score=55
-- 6590 普鴻 setup=extended_watch score=55
-- 1591 駿吉-KY setup=episodic_pivot score=100
-- 5258 虹堡 setup=extended_watch score=45
-- 6423 億而得 setup=extended_watch score=40
-- 6752 叡揚 setup=failed_breakout score=40
-- 8937 合騏* setup=extended_watch score=30
-- 6550 北極星藥業-KY setup=extended_watch score=30
+- 6614 資拓宏宇 setup=failed_breakout score=58
+- 7767 仁大資訊 setup=failed_breakout score=53
+- 6416 瑞祺電通 setup=failed_breakout score=53
+- 6874 倍力 setup=failed_breakout score=38
+- 2939 永邑-KY setup=failed_breakout score=43
+- 7714 創泓科技 setup=failed_breakout score=50
+- 4105 東洋 setup=extended_watch score=70
 
 ## 本週 Breakout / Failed Breakout
 - 無
-- 4105 東洋 setup=failed_breakout score=65
-- 1210 大成 setup=failed_breakout score=65
-- 8272 全景軟體 setup=failed_breakout score=55
-- 6161 捷波 setup=failed_breakout score=55
-- 6150 撼訊 setup=failed_breakout score=50
-- 7765 中華資安 setup=failed_breakout score=45
-- 3051 力特 setup=failed_breakout score=45
-- 7714 創泓科技 setup=failed_breakout score=45
-- 2849 安泰銀 setup=failed_breakout score=45
-- 5523 豐謙 setup=failed_breakout score=40
 - 3285 微端 setup=failed_breakout score=50
 - 6150 撼訊 setup=failed_breakout score=50
 - 7717 萊德光電-KY setup=failed_breakout score=45
@@ -55,28 +45,38 @@
 - 7717 萊德光電-KY setup=failed_breakout score=55
 - 5203 訊連 setup=failed_breakout score=55
 - 8272 全景軟體 setup=failed_breakout score=50
+- 6561 是方 setup=failed_breakout score=50
+- 3704 合勤控 setup=failed_breakout score=45
+- 6752 叡揚 setup=failed_breakout score=40
+- 7867 特力屋 setup=failed_breakout score=40
+- 6938 藍新資訊 setup=failed_breakout score=25
+- 2548 華固 setup=failed_breakout score=60
+- 1264 德麥 setup=failed_breakout score=60
+- 7714 創泓科技 setup=failed_breakout score=50
+- 7765 中華資安 setup=failed_breakout score=45
+- 6221 晉泰 setup=failed_breakout score=45
 
 ## 下週 Watchlist Candidates
-- 6199 天品 setup=anticipation score=60
-- 2412 中華電 setup=anticipation score=65
-- 2254 巨鎧精密-創 setup=extended_watch score=65
-- 2548 華固 setup=anticipation score=65
-- 1476 儒鴻 setup=anticipation score=60
-- 2207 和泰車 setup=anticipation score=60
-- 6241 鑫永洋 setup=extended_watch score=45
-- 4105 東洋 setup=extended_watch score=70
-- 8272 全景軟體 setup=extended_watch score=70
-- 7714 創泓科技 setup=failed_breakout score=50
+- 2412 中華電 setup=anticipation score=73
+- 6199 天品 setup=anticipation score=63
+- 2548 華固 setup=failed_breakout score=73
+- 2254 巨鎧精密-創 setup=extended_watch score=73
+- 1476 儒鴻 setup=anticipation score=63
+- 2207 和泰車 setup=anticipation score=68
+- 8272 全景軟體 setup=extended_watch score=68
+- 5490 同亨 setup=extended_watch score=58
+- 3704 合勤控 setup=failed_breakout score=53
+- 7823 奧義賽博-KY創 setup=episodic_pivot score=100
 - 3158 嘉實 setup=failed_breakout score=55
+- 6241 鑫永洋 setup=extended_watch score=63
 - 7717 萊德光電-KY setup=failed_breakout score=55
-- 1229 聯華 setup=anticipation score=55
-- 6590 普鴻 setup=extended_watch score=55
-- 1591 駿吉-KY setup=episodic_pivot score=100
-- 5258 虹堡 setup=extended_watch score=45
-- 6423 億而得 setup=extended_watch score=40
-- 6752 叡揚 setup=failed_breakout score=40
-- 8937 合騏* setup=extended_watch score=30
-- 6550 北極星藥業-KY setup=extended_watch score=30
+- 6614 資拓宏宇 setup=failed_breakout score=58
+- 7767 仁大資訊 setup=failed_breakout score=53
+- 6416 瑞祺電通 setup=failed_breakout score=53
+- 6874 倍力 setup=failed_breakout score=38
+- 2939 永邑-KY setup=failed_breakout score=43
+- 7714 創泓科技 setup=failed_breakout score=50
+- 4105 東洋 setup=extended_watch score=70
 
 ## Weekly Review Gate
 - gate: {'can_generate_weekly_review': True, 'reason': []}
