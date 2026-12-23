@@ -5,10 +5,10 @@
   "market": "otc",
   "security_type": "common_stock",
   "scan_eligible": true,
-  "report_date": "2026-12-23",
-  "as_of_date": "2026-12-22",
-  "market_data_date": "2026-12-22",
-  "generated_at": "2026-12-23T05:16:47+08:00",
+  "report_date": "2026-12-24",
+  "as_of_date": "2026-12-23",
+  "market_data_date": "2026-12-23",
+  "generated_at": "2026-12-24T05:02:49+08:00",
   "timezone": "Asia/Taipei",
   "source_url": "https://raw.githubusercontent.com/Wynnlin329/stock_daily_report/codex/stock-health-v1/data/chatgpt/symbols/6821.json",
   "data_quality": {
@@ -28,36 +28,36 @@
       "opening_range_low": "reliable_intraday_data_not_available"
     },
     "htf_structure_missing_reason": {},
-    "source_market_file": "data/market/2026/12/2026-12-22-otc-ohlcv.csv"
+    "source_market_file": "data/market/2026/12/2026-12-23-otc-ohlcv.csv"
   },
-  "date": "2026-12-22",
-  "open": 41.5,
-  "high": 42.35,
-  "low": 39.8,
-  "close": 40.95,
-  "volume": 231473,
-  "turnover": 9472452,
-  "ma10": 37.295,
-  "ma20": 37.115,
-  "ma50": 38.964,
-  "avg_volume_20d": 98930.75,
-  "avg_turnover_20d": 3682610.9,
-  "volume_ratio_20d": 2.3397,
+  "date": "2026-12-23",
+  "open": 40.6,
+  "high": 40.9,
+  "low": 37.15,
+  "close": 37.15,
+  "volume": 91819,
+  "turnover": 3593986,
+  "ma10": 37.33,
+  "ma20": 37.0475,
+  "ma50": 38.809,
+  "avg_volume_20d": 101724.4,
+  "avg_turnover_20d": 3841153.5,
+  "volume_ratio_20d": 0.9026,
   "pivot_price": 48.4,
   "stop_reference": 33.1,
-  "adr20_pct": 5.0976,
-  "atr14": 2.1714,
-  "atr14_pct": 5.3026,
-  "stop_risk_pct": 19.1697,
-  "stop_to_adr_ratio": 3.7605,
-  "stop_to_atr_ratio": 3.6152,
-  "return_1m": 10.6757,
-  "return_3m": -0.122,
-  "return_6m": -32.5371,
-  "rs_rank_1m": 64.6967,
-  "rs_rank_3m": 80.6214,
-  "rs_rank_6m": 23.3457,
-  "composite_rs_rank": 59.9326,
+  "adr20_pct": 5.3491,
+  "atr14": 2.3286,
+  "atr14_pct": 6.2681,
+  "stop_risk_pct": 10.9017,
+  "stop_to_adr_ratio": 2.038,
+  "stop_to_atr_ratio": 1.7392,
+  "return_1m": 1.6416,
+  "return_3m": -10.2657,
+  "return_6m": -38.7974,
+  "rs_rank_1m": 40.4289,
+  "rs_rank_3m": 59.0837,
+  "rs_rank_6m": 17.5225,
+  "composite_rs_rank": 41.2315,
   "missing_reason": {},
   "indicator_basis": {
     "adr_window": 20,
@@ -78,36 +78,35 @@
     },
     "valid_trading_day": "positive complete OHLC and volume>0"
   },
-  "prior_move_pct_20d": 13.3995,
-  "prior_move_pct_60d": 23.5135,
+  "prior_move_pct_20d": 6.4516,
+  "prior_move_pct_60d": 15.9459,
   "high_52w": 71.7,
-  "distance_to_52w_high_pct": -42.887,
+  "distance_to_52w_high_pct": -48.1869,
   "flag_duration_days": 41,
-  "flag_depth_pct": 27.5711,
+  "flag_depth_pct": 22.8438,
   "higher_lows_count": 19,
-  "range_contraction_ratio": 1.8465,
-  "volume_contraction_ratio": 0.7664,
-  "ma10_slope": 0.6884,
-  "ma20_slope": -0.1547,
-  "ma50_slope": -1.9033,
-  "distance_to_ma10_pct": 9.8002,
-  "distance_to_ma20_pct": 10.3327,
-  "monthly_close": 40.95,
-  "monthly_ma12": 46.925,
+  "range_contraction_ratio": 2.4673,
+  "volume_contraction_ratio": 0.783,
+  "ma10_slope": 1.1927,
+  "ma20_slope": -0.0876,
+  "ma50_slope": -1.9851,
+  "distance_to_ma10_pct": -0.4822,
+  "distance_to_ma20_pct": 0.2767,
+  "monthly_close": 37.15,
+  "monthly_ma12": 46.6083,
   "monthly_above_ma12": false,
-  "weekly_trend_state": "neutral",
-  "long_term_ma_state": "neutral",
+  "weekly_trend_state": "downtrend",
+  "long_term_ma_state": "falling",
   "daily_trigger_state": "inside_flag",
-  "htf_structure_score": 20,
-  "htf_structure_status": "too_deep",
+  "htf_structure_score": 30,
+  "htf_structure_status": "developing",
   "htf_rejection_reasons": [
     "prior_move_below_threshold",
     "flag_duration_too_long",
-    "flag_depth_exceeds_threshold",
     "range_not_contracting",
     "ma20_not_rising",
     "monthly_below_ma12",
-    "weekly_trend_neutral"
+    "weekly_trend_downtrend"
   ],
   "htf_missing_reason": {},
   "htf_structure_basis": {
@@ -141,27 +140,29 @@
     "excluded_isolated_price_outlier_dates": [],
     "isolated_price_outlier_threshold_pct": 40
   },
-  "gap_pct": 5.598,
-  "open_vs_prior_close_pct": 5.598,
-  "daily_volume_ratio": 2.3397,
-  "ep_close_location_pct": 45.098,
+  "gap_pct": -0.8547,
+  "open_vs_prior_close_pct": -0.8547,
+  "daily_volume_ratio": 0.9026,
+  "ep_close_location_pct": 0.0,
   "catalyst_type": null,
   "catalyst_date": null,
   "catalyst_source": null,
   "catalyst_surprise_score": null,
   "revenue_growth_yoy": null,
   "eps_growth_yoy": null,
-  "prior_3m_extension_pct": -1.995,
-  "prior_6m_extension_pct": -35.2554,
+  "prior_3m_extension_pct": -0.122,
+  "prior_6m_extension_pct": -32.5371,
   "volume_first_15m_ratio": null,
   "volume_first_30m_ratio": null,
   "opening_range_high": null,
   "opening_range_low": null,
-  "ep_quality_score": 35,
+  "ep_quality_score": 10,
   "ep_status": "rejected",
   "ep_rejection_reasons": [
     "no_verified_mops_catalyst_in_allowed_window",
-    "weak_close_after_repricing"
+    "no_material_gap_or_repricing",
+    "weak_close_after_repricing",
+    "daily_volume_ratio_below_threshold"
   ],
   "ep_missing_reason": {
     "catalyst_surprise_score": "directional_event_surprise_not_available",
@@ -175,7 +176,7 @@
   "ep_score_breakdown": {
     "verified_catalyst": 0,
     "repricing": 0,
-    "abnormal_volume": 25,
+    "abnormal_volume": 0,
     "catalyst_timing": 0,
     "extension_quality": 10
   },
@@ -184,12 +185,12 @@
   "catalyst_event_verified": false,
   "catalyst_direction": null,
   "catalyst_direction_interpreted": false,
-  "mops_data_date": "2026-12-22",
+  "mops_data_date": "2026-12-23",
   "mops_date_validation": "matched",
   "mops_data_date_matches_analysis_date": true,
   "ep_basis": {
-    "analysis_date": "2026-12-22",
-    "prior_close": 39.3,
+    "analysis_date": "2026-12-23",
+    "prior_close": 40.95,
     "average_volume_window_days": 20,
     "catalyst_lookback_calendar_days": 3,
     "latest_same_day_catalyst_time": "13:30",
@@ -198,124 +199,77 @@
     "event_direction_inferred": false,
     "real_trading": false
   },
-  "setup_type": "extended_watch",
+  "setup_type": "insufficient_data",
   "extended_risk": false,
   "risk_notes": [
     "僅供研究與人工複核，不構成買賣建議",
     "距離風險參考位置超過門檻"
   ],
-  "grade_v1": "C",
-  "score_v1": 29,
+  "grade_v1": "Ungraded",
+  "score_v1": null,
   "grade_v2_shadow": "C",
-  "score_v2_shadow": 39.22,
-  "grade_difference": "same",
+  "score_v2_shadow": 35.86,
+  "grade_difference": "Ungraded->C",
   "v2_rejection_reasons": [
-    "grade_cap:failed_or_invalid_htf_cap_c",
     "grade_cap:composite_rs_below_60_cap_c",
-    "grade_cap:stop_risk_above_absolute_cap_c",
     "grade_cap:liquidity_below_minimum_cap_c"
   ],
   "grading_v1": {
     "policy_id": "qullamaggie-grading-policy",
     "policy_version": "1.0.0",
-    "grade_score_v1": 29,
-    "component_scores": {
-      "trend": 10,
-      "relative_strength": 9,
-      "setup_structure": 5,
-      "trigger_position": 0,
-      "stop_quality": 0,
-      "liquidity": 0,
-      "volume_confirmation": 5
-    },
-    "preliminary_grade": "C",
-    "final_grade": "C",
-    "setup_type": "extended_watch",
-    "entry_reference": 48.4,
-    "pivot_distance_pct": 15.39,
-    "stop_risk_pct": 31.61,
-    "avg_turnover_20d_est": 4051214.21,
+    "grade_score_v1": null,
+    "component_scores": {},
+    "preliminary_grade": null,
+    "final_grade": "Ungraded",
+    "setup_type": "insufficient_data",
+    "entry_reference": null,
+    "pivot_distance_pct": null,
+    "stop_risk_pct": null,
+    "avg_turnover_20d_est": null,
     "hard_gate_results": [
       {
-        "id": "scan_eligible_false",
-        "triggered": false
-      },
-      {
-        "id": "required_data_missing_or_invalid",
-        "triggered": false
-      },
-      {
-        "id": "ohlcv_incomplete",
-        "triggered": false
-      },
-      {
         "id": "setup_insufficient_or_unknown",
-        "triggered": false
-      },
-      {
-        "id": "derived_data_invalid",
-        "triggered": false
+        "triggered": true
       }
     ],
-    "applied_caps": [
-      "stop_risk_over_12_cap_c",
-      "avg_turnover_below_15m_cap_c",
-      "stop_risk_above_10_cap_b",
-      "stop_risk_above_8_cap_a_minus",
-      "relative_strength_below_85_cap_a_minus"
-    ],
-    "major_defects": [
-      "stop_risk_over_12",
-      "avg_turnover_below_15m"
-    ],
-    "minor_defects": [
-      "relative_strength_75_to_below_85",
-      "trend_not_fully_aligned"
-    ],
+    "applied_caps": [],
+    "major_defects": [],
+    "minor_defects": [],
     "reasons": [
-      "raw_score=29 對應 preliminary_grade=C。",
-      "套用必要條件與 grade caps 後 final_grade=C。"
+      "Setup 資料不足或類型未知，依 policy 保持 Ungraded。"
     ],
     "upgrade_requirements": [],
     "missing_fields": [],
     "data_errors": [],
-    "market_regime": "neutral",
-    "market_gate": "watch",
-    "action_status": "watch_or_reject",
-    "block_reason": null
+    "market_regime": "risk_off",
+    "market_gate": "not_applicable",
+    "action_status": "not_applicable",
+    "block_reason": "quality_grade_unavailable"
   },
   "grading_v2_shadow": {
     "policy_id": "qullamaggie-grading-policy-v2",
     "policy_version": "2.0.0-shadow.1",
     "policy_status": "shadow",
     "grade_v2_shadow": "C",
-    "score_v2_shadow": 39.22,
+    "score_v2_shadow": 35.86,
     "preliminary_grade_v2_shadow": "C",
     "component_scores": {
-      "timeframe_trend": 5.5,
-      "multi_period_rs": 11.22,
+      "timeframe_trend": 3.0,
+      "multi_period_rs": 7.86,
       "prior_move": 0.0,
-      "htf_structure": 3.0,
+      "htf_structure": 4.5,
       "pivot_position": 0.0,
-      "stop_quality": 9.5,
-      "volume_behavior": 5.0,
+      "stop_quality": 12.5,
+      "volume_behavior": 3.0,
       "liquidity": 0.0,
       "extension_risk": 5.0
     },
-    "pivot_distance_pct": -15.39,
+    "pivot_distance_pct": -23.24,
     "missing_fields": [],
     "data_errors": [],
     "applied_caps": [
       {
-        "id": "failed_or_invalid_htf_cap_c",
-        "maximum_grade": "C"
-      },
-      {
         "id": "composite_rs_below_60_cap_c",
-        "maximum_grade": "C"
-      },
-      {
-        "id": "stop_risk_above_absolute_cap_c",
         "maximum_grade": "C"
       },
       {
@@ -325,12 +279,10 @@
     ],
     "hard_risk_checks": [],
     "v2_rejection_reasons": [
-      "grade_cap:failed_or_invalid_htf_cap_c",
       "grade_cap:composite_rs_below_60_cap_c",
-      "grade_cap:stop_risk_above_absolute_cap_c",
       "grade_cap:liquidity_below_minimum_cap_c"
     ],
-    "market_regime": "neutral",
+    "market_regime": "risk_off",
     "market_gate_shadow": "watch"
   }
 }
