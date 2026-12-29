@@ -5,10 +5,10 @@
   "market": "listed",
   "security_type": "common_stock",
   "scan_eligible": true,
-  "report_date": "2026-12-29",
-  "as_of_date": "2026-12-28",
-  "market_data_date": "2026-12-28",
-  "generated_at": "2026-12-29T08:27:54+08:00",
+  "report_date": "2026-12-30",
+  "as_of_date": "2026-12-29",
+  "market_data_date": "2026-12-29",
+  "generated_at": "2026-12-30T06:03:14+08:00",
   "timezone": "Asia/Taipei",
   "source_url": "https://raw.githubusercontent.com/Wynnlin329/stock_daily_report/codex/stock-health-v1/data/chatgpt/symbols/6541.json",
   "data_quality": {
@@ -16,7 +16,7 @@
     "technical_indicators_complete": true,
     "enhanced_indicators_complete": true,
     "enhanced_indicator_missing_reason": {},
-    "htf_structure_complete": true,
+    "htf_structure_complete": false,
     "episodic_pivot_complete": false,
     "episodic_pivot_missing_reason": {
       "catalyst_surprise_score": "directional_event_surprise_not_available",
@@ -27,37 +27,40 @@
       "opening_range_high": "reliable_intraday_data_not_available",
       "opening_range_low": "reliable_intraday_data_not_available"
     },
-    "htf_structure_missing_reason": {},
-    "source_market_file": "data/market/2026/12/2026-12-28-listed-ohlcv.csv"
+    "htf_structure_missing_reason": {
+      "range_contraction_ratio": "insufficient_flag_duration:2/10",
+      "volume_contraction_ratio": "insufficient_flag_duration:2/10"
+    },
+    "source_market_file": "data/market/2026/12/2026-12-29-listed-ohlcv.csv"
   },
-  "date": "2026-12-28",
-  "open": 33.35,
-  "high": 33.35,
-  "low": 33.35,
-  "close": 33.35,
-  "volume": 341923,
-  "turnover": 11403111,
-  "ma10": 25.85,
-  "ma20": 24.6975,
-  "ma50": 26.495,
-  "avg_volume_20d": 294563.3,
-  "avg_turnover_20d": 7118062.35,
-  "volume_ratio_20d": 1.1608,
+  "date": "2026-12-29",
+  "open": 36.65,
+  "high": 36.65,
+  "low": 36.65,
+  "close": 36.65,
+  "volume": 336335,
+  "turnover": 12326648,
+  "ma10": 27.195,
+  "ma20": 25.38,
+  "ma50": 26.61,
+  "avg_volume_20d": 304819.3,
+  "avg_turnover_20d": 7530653.55,
+  "volume_ratio_20d": 1.1034,
   "pivot_price": 34.4,
   "stop_reference": 21.55,
-  "adr20_pct": 4.4116,
-  "atr14": 1.575,
-  "atr14_pct": 4.7226,
-  "stop_risk_pct": 35.3823,
-  "stop_to_adr_ratio": 8.0203,
-  "stop_to_atr_ratio": 7.4921,
-  "return_1m": 46.9163,
-  "return_3m": 6.3796,
-  "return_6m": -17.5525,
-  "rs_rank_1m": 97.2945,
-  "rs_rank_3m": 90.9424,
-  "rs_rank_6m": 53.6034,
-  "composite_rs_rank": 84.1485,
+  "adr20_pct": 4.292,
+  "atr14": 1.7607,
+  "atr14_pct": 4.8041,
+  "stop_risk_pct": 41.2005,
+  "stop_to_adr_ratio": 9.5994,
+  "stop_to_atr_ratio": 8.5761,
+  "return_1m": 59.3478,
+  "return_3m": 17.8457,
+  "return_6m": -13.866,
+  "rs_rank_1m": 98.4959,
+  "rs_rank_3m": 94.5227,
+  "rs_rank_6m": 59.1601,
+  "composite_rs_rank": 87.2713,
   "missing_reason": {},
   "indicator_basis": {
     "adr_window": 20,
@@ -78,36 +81,37 @@
     },
     "valid_trading_day": "positive complete OHLC and volume>0"
   },
-  "prior_move_pct_20d": 8.6879,
-  "prior_move_pct_60d": 8.6879,
+  "prior_move_pct_20d": 54.7564,
+  "prior_move_pct_60d": 55.1163,
   "high_52w": 65.5,
-  "distance_to_52w_high_pct": -49.084,
-  "flag_duration_days": 40,
-  "flag_depth_pct": 29.8532,
-  "higher_lows_count": 15,
-  "range_contraction_ratio": 0.5387,
-  "volume_contraction_ratio": 0.659,
-  "ma10_slope": 10.211,
-  "ma20_slope": 5.7256,
-  "ma50_slope": -1.7102,
-  "distance_to_ma10_pct": 29.0135,
-  "distance_to_ma20_pct": 35.0339,
-  "monthly_close": 33.35,
-  "monthly_ma12": 37.3292,
+  "distance_to_52w_high_pct": -44.0458,
+  "flag_duration_days": 2,
+  "flag_depth_pct": 0.0,
+  "higher_lows_count": 1,
+  "range_contraction_ratio": null,
+  "volume_contraction_ratio": null,
+  "ma10_slope": 15.4287,
+  "ma20_slope": 8.2418,
+  "ma50_slope": -0.6088,
+  "distance_to_ma10_pct": 34.7674,
+  "distance_to_ma20_pct": 44.405,
+  "monthly_close": 36.65,
+  "monthly_ma12": 37.6042,
   "monthly_above_ma12": false,
   "weekly_trend_state": "neutral",
   "long_term_ma_state": "neutral",
   "daily_trigger_state": "extended",
-  "htf_structure_score": 30,
-  "htf_structure_status": "extended",
+  "htf_structure_score": 60,
+  "htf_structure_status": "insufficient_data",
   "htf_rejection_reasons": [
-    "prior_move_below_threshold",
-    "flag_depth_exceeds_threshold",
-    "higher_lows_insufficient",
+    "flag_duration_too_short",
     "monthly_below_ma12",
     "weekly_trend_neutral"
   ],
-  "htf_missing_reason": {},
+  "htf_missing_reason": {
+    "range_contraction_ratio": "insufficient_flag_duration:2/10",
+    "volume_contraction_ratio": "insufficient_flag_duration:2/10"
+  },
   "htf_structure_basis": {
     "flag_duration_range": [
       10,
@@ -142,9 +146,9 @@
     ],
     "isolated_price_outlier_threshold_pct": 40
   },
-  "gap_pct": 9.8847,
-  "open_vs_prior_close_pct": 9.8847,
-  "daily_volume_ratio": 1.1608,
+  "gap_pct": 9.8951,
+  "open_vs_prior_close_pct": 9.8951,
+  "daily_volume_ratio": 1.1034,
   "ep_close_location_pct": null,
   "catalyst_type": null,
   "catalyst_date": null,
@@ -152,8 +156,8 @@
   "catalyst_surprise_score": null,
   "revenue_growth_yoy": null,
   "eps_growth_yoy": null,
-  "prior_3m_extension_pct": -6.6154,
-  "prior_6m_extension_pct": -24.9691,
+  "prior_3m_extension_pct": 6.3796,
+  "prior_6m_extension_pct": -17.5525,
   "volume_first_15m_ratio": null,
   "volume_first_30m_ratio": null,
   "opening_range_high": null,
@@ -181,12 +185,12 @@
   "catalyst_event_verified": false,
   "catalyst_direction": null,
   "catalyst_direction_interpreted": false,
-  "mops_data_date": "2026-12-28",
+  "mops_data_date": "2026-12-29",
   "mops_date_validation": "matched",
   "mops_data_date_matches_analysis_date": true,
   "ep_basis": {
-    "analysis_date": "2026-12-28",
-    "prior_close": 30.35,
+    "analysis_date": "2026-12-29",
+    "prior_close": 33.35,
     "average_volume_window_days": 20,
     "catalyst_lookback_calendar_days": 3,
     "latest_same_day_catalyst_time": "13:30",
@@ -202,26 +206,22 @@
     "距離風險參考位置超過門檻"
   ],
   "grade_v1": "C",
-  "score_v1": 45,
-  "grade_v2_shadow": "C",
-  "score_v2_shadow": 45.43,
-  "grade_difference": "same",
+  "score_v1": 33,
+  "grade_v2_shadow": "Ungraded",
+  "score_v2_shadow": null,
+  "grade_difference": "C->Ungraded",
   "v2_rejection_reasons": [
-    "grade_cap:failed_or_invalid_htf_cap_c",
-    "grade_cap:stop_risk_above_absolute_cap_c",
-    "grade_cap:stop_to_adr_above_absolute_cap_c",
-    "grade_cap:stop_to_atr_above_absolute_cap_c",
-    "grade_cap:liquidity_below_minimum_cap_c"
+    "必要欄位缺少或型別無效，依 v2 缺值政策維持 Ungraded。"
   ],
   "grading_v1": {
     "policy_id": "qullamaggie-grading-policy",
     "policy_version": "1.0.0",
-    "grade_score_v1": 45,
+    "grade_score_v1": 33,
     "component_scores": {
       "trend": 10,
       "relative_strength": 15,
       "setup_structure": 5,
-      "trigger_position": 12,
+      "trigger_position": 0,
       "stop_quality": 0,
       "liquidity": 0,
       "volume_confirmation": 3
@@ -230,9 +230,9 @@
     "final_grade": "C",
     "setup_type": "extended_watch",
     "entry_reference": 34.4,
-    "pivot_distance_pct": 3.05,
+    "pivot_distance_pct": -6.54,
     "stop_risk_pct": 37.35,
-    "avg_turnover_20d_est": 9823686.05,
+    "avg_turnover_20d_est": 11171627.34,
     "hard_gate_results": [
       {
         "id": "scan_eligible_false",
@@ -256,6 +256,7 @@
       }
     ],
     "applied_caps": [
+      "above_pivot_over_5_cap_c",
       "stop_risk_over_12_cap_c",
       "avg_turnover_below_15m_cap_c",
       "stop_risk_above_10_cap_b",
@@ -263,20 +264,21 @@
     ],
     "major_defects": [
       "stop_risk_over_12",
-      "avg_turnover_below_15m"
+      "avg_turnover_below_15m",
+      "above_pivot_over_5"
     ],
     "minor_defects": [
       "volume_ratio_below_1_5",
       "trend_not_fully_aligned"
     ],
     "reasons": [
-      "raw_score=45 對應 preliminary_grade=C。",
+      "raw_score=33 對應 preliminary_grade=C。",
       "套用必要條件與 grade caps 後 final_grade=C。"
     ],
     "upgrade_requirements": [],
     "missing_fields": [],
     "data_errors": [],
-    "market_regime": "risk_off",
+    "market_regime": "neutral",
     "market_gate": "watch",
     "action_status": "watch_or_reject",
     "block_reason": null
@@ -285,54 +287,21 @@
     "policy_id": "qullamaggie-grading-policy-v2",
     "policy_version": "2.0.0-shadow.1",
     "policy_status": "shadow",
-    "grade_v2_shadow": "C",
-    "score_v2_shadow": 45.43,
-    "preliminary_grade_v2_shadow": "C",
-    "component_scores": {
-      "timeframe_trend": 3.5,
-      "multi_period_rs": 15.93,
-      "prior_move": 0.0,
-      "htf_structure": 4.5,
-      "pivot_position": 6.0,
-      "stop_quality": 9.5,
-      "volume_behavior": 4.0,
-      "liquidity": 0.0,
-      "extension_risk": 2.0
-    },
-    "pivot_distance_pct": -3.05,
-    "missing_fields": [],
-    "data_errors": [],
-    "applied_caps": [
-      {
-        "id": "failed_or_invalid_htf_cap_c",
-        "maximum_grade": "C"
-      },
-      {
-        "id": "stop_risk_above_absolute_cap_c",
-        "maximum_grade": "C"
-      },
-      {
-        "id": "stop_to_adr_above_absolute_cap_c",
-        "maximum_grade": "C"
-      },
-      {
-        "id": "stop_to_atr_above_absolute_cap_c",
-        "maximum_grade": "C"
-      },
-      {
-        "id": "liquidity_below_minimum_cap_c",
-        "maximum_grade": "C"
-      }
+    "grade_v2_shadow": "Ungraded",
+    "score_v2_shadow": null,
+    "preliminary_grade_v2_shadow": null,
+    "component_scores": {},
+    "pivot_distance_pct": null,
+    "missing_fields": [
+      "volume_contraction_ratio"
     ],
+    "data_errors": [],
+    "applied_caps": [],
     "hard_risk_checks": [],
     "v2_rejection_reasons": [
-      "grade_cap:failed_or_invalid_htf_cap_c",
-      "grade_cap:stop_risk_above_absolute_cap_c",
-      "grade_cap:stop_to_adr_above_absolute_cap_c",
-      "grade_cap:stop_to_atr_above_absolute_cap_c",
-      "grade_cap:liquidity_below_minimum_cap_c"
+      "必要欄位缺少或型別無效，依 v2 缺值政策維持 Ungraded。"
     ],
-    "market_regime": "risk_off",
-    "market_gate_shadow": "watch"
+    "market_regime": "neutral",
+    "market_gate_shadow": "not_applicable"
   }
 }
