@@ -1,46 +1,46 @@
-# ChatGPT Daily Qullamaggie Source: 2026-12-25
+# ChatGPT Daily Qullamaggie Source: 2026-12-29
 
 本資料包僅供 ChatGPT 排程研究與人工複核，不構成交易建議。
 
 ## 資料日期與 Freshness
-- data_freshness: {'report_date': '2026-12-25', 'as_of_date': '2026-12-24', 'market_data_date': '2026-12-24', 'expected_market_data_date': '2026-12-24', 'latest_market_data_date': '2026-12-24', 'is_latest_trading_data_current': True, 'reason': 'Latest trading data is current'}
+- data_freshness: {'report_date': '2026-12-29', 'as_of_date': '2026-12-28', 'market_data_date': '2026-12-28', 'expected_market_data_date': '2026-12-28', 'latest_market_data_date': '2026-12-28', 'is_latest_trading_data_current': True, 'reason': 'Latest trading data is current'}
 
 ## Scan Readiness
-- scan_readiness: {'can_run_technical_scan': True, 'can_run_qullamaggie_scan': True, 'can_generate_new_paper_trade_candidate': True, 'can_use_institutional_confirmation': True, 'can_use_margin_short_risk': True, 'can_use_mops_catalyst': True, 'reasons': []}
+- scan_readiness: {'can_run_technical_scan': True, 'can_run_qullamaggie_scan': True, 'can_generate_new_paper_trade_candidate': True, 'can_use_institutional_confirmation': False, 'can_use_margin_short_risk': True, 'can_use_mops_catalyst': True, 'reasons': []}
 
 ## Qullamaggie Market Regime
-- market_regime: {'status': 'risk_off', 'score': 0, 'reasons': ['benchmark regime=risk_off'], 'risk_notes': [], 'metrics': {'listed': {'close': 38040.02, 'ma20': 38825.8805, 'ma50': 41541.7944, 'return_20d_pct': -0.4069}, 'otc': {'close': 290.22, 'ma20': 299.901, 'ma50': 328.0612, 'return_20d_pct': 5.1636}}}
+- market_regime: {'status': 'risk_off', 'score': 0, 'reasons': ['benchmark regime=risk_off'], 'risk_notes': [], 'metrics': {'listed': {'close': 37870.34, 'ma20': 38761.807, 'ma50': 41332.375, 'return_20d_pct': -3.2731}, 'otc': {'close': 288.87, 'ma20': 299.8525, 'ma50': 325.5524, 'return_20d_pct': -0.3347}}}
 
 ## Setup Counts
-- setup_counts: {'breakout': 0, 'episodic_pivot': 9, 'anticipation': 7, 'extended_watch': 50, 'failed_breakout': 22, 'insufficient_data': 50}
+- setup_counts: {'breakout': 0, 'episodic_pivot': 0, 'anticipation': 7, 'extended_watch': 50, 'failed_breakout': 14, 'insufficient_data': 50}
 
 ## Top Candidates
-- 2464 盟立 setup=episodic_pivot score=100
-- 4510 高鋒 setup=episodic_pivot score=100
-- 6588 東典光電 setup=episodic_pivot score=100
-- 3702 大聯大 setup=episodic_pivot score=100
-- 9802 鈺齊-KY setup=episodic_pivot score=100
-- 7805 威聯通 setup=episodic_pivot score=100
-- 8249 菱光 setup=episodic_pivot score=100
-- 6838 台新藥 setup=episodic_pivot score=100
-- 2380 虹光 setup=episodic_pivot score=100
-- 9939 宏全 setup=anticipation score=65
-- 2412 中華電 setup=anticipation score=60
-- 1229 聯華 setup=anticipation score=60
-- 2474 可成 setup=anticipation score=60
+- 2474 可成 setup=anticipation score=65
+- 9939 宏全 setup=anticipation score=60
+- 2412 中華電 setup=anticipation score=55
+- 2207 和泰車 setup=anticipation score=55
+- 4105 東洋 setup=anticipation score=55
 - 3227 原相 setup=anticipation score=55
-- 2597 潤弘 setup=anticipation score=50
-- 1476 儒鴻 setup=anticipation score=45
-- 2548 華固 setup=extended_watch score=75
-- 2254 巨鎧精密-創 setup=extended_watch score=70
-- 6199 天品 setup=extended_watch score=70
-- 4106 雃博 setup=extended_watch score=65
+- 2597 潤弘 setup=anticipation score=45
+- 1229 聯華 setup=extended_watch score=75
+- 2033 佳大 setup=extended_watch score=65
+- 5388 中磊 setup=extended_watch score=65
+- 6199 天品 setup=extended_watch score=65
+- 4540 全球傳動 setup=extended_watch score=65
+- 6753 龍德造船 setup=extended_watch score=65
+- 9935 慶豐富 setup=extended_watch score=65
+- 1414 東和 setup=extended_watch score=65
+- 1733 五鼎 setup=extended_watch score=65
+- 6416 瑞祺電通 setup=extended_watch score=60
+- 2379 瑞昱 setup=extended_watch score=60
+- 3036 文曄 setup=extended_watch score=60
+- 2851 中再保 setup=extended_watch score=60
 
 ## Paper Trading Decision Gate
-- gate: {'can_create_new_simulated_buy_candidate': True, 'reason': [], 'allowed_actions': ['可產生資料狀態報告', '可產生候選股研究清單', '可更新觀察名單', '可做 MOPS 事件人工複核'], 'blocked_actions': []}
+- gate: {'can_create_new_simulated_buy_candidate': True, 'reason': ['法人資料不可用，僅停用法人確認'], 'allowed_actions': ['可產生資料狀態報告', '可產生候選股研究清單', '可更新觀察名單', '可做 MOPS 事件人工複核'], 'blocked_actions': ['不得宣稱法人確認']}
 
 ## Disabled Sections
-- 無
+- 不得宣稱法人確認
 
 ## Source URLs
 - latest_json: https://raw.githubusercontent.com/Wynnlin329/stock_daily_report/codex/stock-health-v1/latest.json
