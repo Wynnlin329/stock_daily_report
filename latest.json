@@ -1,29 +1,29 @@
 {
   "schema_version": "1.0",
-  "report_date": "2026-12-30",
-  "as_of_date": "2026-12-29",
-  "market_data_date": "2026-12-29",
-  "generated_at": "2026-12-30T06:03:14+08:00",
+  "report_date": "2026-12-31",
+  "as_of_date": "2026-12-30",
+  "market_data_date": "2026-12-30",
+  "generated_at": "2026-12-31T05:48:55+08:00",
   "timezone": "Asia/Taipei",
   "market_is_trading_day": true,
   "market_data_is_trading_day": true,
-  "latest_market_data_date": "2026-12-29",
+  "latest_market_data_date": "2026-12-30",
   "data_freshness": {
-    "report_date": "2026-12-30",
-    "as_of_date": "2026-12-29",
-    "market_data_date": "2026-12-29",
-    "expected_market_data_date": "2026-12-29",
-    "latest_market_data_date": "2026-12-29",
+    "report_date": "2026-12-31",
+    "as_of_date": "2026-12-30",
+    "market_data_date": "2026-12-30",
+    "expected_market_data_date": "2026-12-30",
+    "latest_market_data_date": "2026-12-30",
     "is_latest_trading_data_current": true,
     "reason": "Latest trading data is current"
   },
   "sources": {
     "twse": {
       "name": "TWSE",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": true,
       "http_status": 200,
-      "data_date": "2026-12-29",
+      "data_date": "2026-12-30",
       "is_current": true,
       "date_explicit": true,
       "machine_readable": true,
@@ -33,14 +33,14 @@
       "role": "主資料源",
       "evidence": "上市 OHLCV parsed 1406 rows from official endpoint",
       "error": "",
-      "response_time_ms": 1869
+      "response_time_ms": 1070
     },
     "tpex": {
       "name": "TPEx",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": true,
       "http_status": 200,
-      "data_date": "2026-12-29",
+      "data_date": "2026-12-30",
       "is_current": true,
       "date_explicit": true,
       "machine_readable": true,
@@ -48,13 +48,13 @@
       "dynamic_loading_suspected": false,
       "schedule_ready": true,
       "role": "主資料源",
-      "evidence": "上櫃 OHLCV parsed 13837 rows from official endpoint",
+      "evidence": "上櫃 OHLCV parsed 13862 rows from official endpoint",
       "error": "",
-      "response_time_ms": 5216
+      "response_time_ms": 6281
     },
     "data_gov_tw": {
       "name": "data.gov.tw",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": true,
       "http_status": 200,
       "data_date": null,
@@ -67,14 +67,14 @@
       "role": "主資料源",
       "evidence": "GET https://data.gov.tw/ succeeded, but no explicit data date was parsed",
       "error": "未取得明確資料日期；不可判定為當日資料可用",
-      "response_time_ms": 3377
+      "response_time_ms": 3139
     },
     "mops": {
       "name": "MOPS",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": true,
       "http_status": 200,
-      "data_date": "2026-12-29",
+      "data_date": "2026-12-30",
       "is_current": true,
       "date_explicit": true,
       "machine_readable": true,
@@ -82,13 +82,13 @@
       "dynamic_loading_suspected": false,
       "schedule_ready": true,
       "role": "主資料源",
-      "evidence": "MOPS 重大訊息查詢成功，資料日期 2026-12-29，事件 283 則",
+      "evidence": "MOPS 重大訊息查詢成功，資料日期 2026-12-30，事件 232 則",
       "error": "",
-      "response_time_ms": 801
+      "response_time_ms": 1041
     },
     "goodinfo": {
       "name": "Goodinfo",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": false,
       "http_status": 403,
       "data_date": null,
@@ -101,11 +101,11 @@
       "role": "候補資料源",
       "evidence": "GET https://goodinfo.tw/tw/index.asp failed with status=403",
       "error": "HTTP 403: Forbidden",
-      "response_time_ms": 140
+      "response_time_ms": 115
     },
     "yahoo_tw_stock": {
       "name": "Yahoo 奇摩股市",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": true,
       "http_status": 200,
       "data_date": null,
@@ -118,11 +118,11 @@
       "role": "催化新聞源",
       "evidence": "GET https://tw.stock.yahoo.com/ succeeded, but no explicit data date was parsed",
       "error": "未取得明確資料日期；不可判定為當日資料可用",
-      "response_time_ms": 1709
+      "response_time_ms": 1746
     },
     "cnyes": {
       "name": "鉅亨網 Cnyes",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": true,
       "http_status": 200,
       "data_date": null,
@@ -135,11 +135,11 @@
       "role": "催化新聞源",
       "evidence": "GET https://www.cnyes.com/twstock/ succeeded, but no explicit data date was parsed",
       "error": "未取得明確資料日期；不可判定為當日資料可用",
-      "response_time_ms": 1247
+      "response_time_ms": 430
     },
     "moneydj": {
       "name": "MoneyDJ",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": true,
       "http_status": 200,
       "data_date": null,
@@ -152,11 +152,11 @@
       "role": "催化新聞源",
       "evidence": "GET https://www.moneydj.com/ succeeded, but no explicit data date was parsed",
       "error": "未取得明確資料日期；不可判定為當日資料可用",
-      "response_time_ms": 1029
+      "response_time_ms": 1043
     },
     "tradingview": {
       "name": "TradingView",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": true,
       "http_status": 200,
       "data_date": null,
@@ -169,11 +169,11 @@
       "role": "人工複核源",
       "evidence": "GET https://tw.tradingview.com/markets/stocks-taiwan/ succeeded, but no explicit data date was parsed",
       "error": "未取得明確資料日期；不可判定為當日資料可用",
-      "response_time_ms": 407
+      "response_time_ms": 473
     },
     "wantgoo": {
       "name": "WantGoo",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": false,
       "http_status": 403,
       "data_date": null,
@@ -186,11 +186,11 @@
       "role": "人工複核源",
       "evidence": "GET https://www.wantgoo.com/ failed with status=403",
       "error": "HTTP 403: Forbidden",
-      "response_time_ms": 62
+      "response_time_ms": 24
     },
     "cmoney": {
       "name": "CMoney",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": true,
       "http_status": 200,
       "data_date": null,
@@ -203,11 +203,11 @@
       "role": "人工複核源",
       "evidence": "GET https://www.cmoney.tw/ succeeded, but no explicit data date was parsed",
       "error": "未取得明確資料日期；不可判定為當日資料可用",
-      "response_time_ms": 1843
+      "response_time_ms": 1957
     },
     "statementdog": {
       "name": "財報狗 StatementDog",
-      "checked_at": "2026-12-30T06:03:14+08:00",
+      "checked_at": "2026-12-31T05:48:55+08:00",
       "reachable": true,
       "http_status": 200,
       "data_date": null,
@@ -220,7 +220,7 @@
       "role": "人工複核源",
       "evidence": "GET https://statementdog.com/ succeeded, but no explicit data date was parsed",
       "error": "未取得明確資料日期；不可判定為當日資料可用",
-      "response_time_ms": 1025
+      "response_time_ms": 914
     }
   },
   "coverage": {
@@ -237,7 +237,7 @@
     "otc_ohlcv": {
       "available": true,
       "source": "TPEx",
-      "notes": "13837 OTC rows parsed"
+      "notes": "13862 OTC rows parsed"
     },
     "volume_ranking": {
       "available": true,
@@ -267,7 +267,7 @@
     "institutional_trading": {
       "available": true,
       "source": "TWSE/TPEx",
-      "notes": "16765 institutional rows parsed from official sources"
+      "notes": "15893 institutional rows parsed from official sources"
     },
     "margin_short": {
       "available": true,
@@ -277,7 +277,7 @@
     "material_information": {
       "available": true,
       "source": "MOPS",
-      "notes": "MOPS material information query verified with 283 events"
+      "notes": "MOPS material information query verified with 232 events"
     },
     "revenue_financials": {
       "available": false,
@@ -369,19 +369,19 @@
       "promotion_requires_explicit_policy_change": true
     },
     "summary": {
-      "total_symbols": 1941,
-      "comparable_symbols": 58,
-      "ungraded_v2_symbols": 317,
-      "grade_changed_symbols": 1610,
+      "total_symbols": 1920,
+      "comparable_symbols": 67,
+      "ungraded_v2_symbols": 339,
+      "grade_changed_symbols": 1571,
       "grade_v1_counts": {
-        "B": 3,
-        "C": 98,
-        "Ungraded": 1840
+        "B": 4,
+        "C": 118,
+        "Ungraded": 1798
       },
       "grade_v2_shadow_counts": {
-        "B": 7,
-        "C": 1617,
-        "Ungraded": 317
+        "B": 5,
+        "C": 1576,
+        "Ungraded": 339
       }
     }
   }

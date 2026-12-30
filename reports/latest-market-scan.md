@@ -1,130 +1,130 @@
-# 全市場掃描摘要：2026/12/29（星期二）
+# 全市場掃描摘要：2026/12/30（星期三）
 
 本摘要僅供研究與人工複核，不構成買賣建議。
 
-- 執行時間：2026-12-30T06:03:14+08:00
+- 執行時間：2026-12-31T05:48:55+08:00
 - 是否足以執行全市場掃描：True
 - 整體信心等級：high
-- 可用歷史交易日：361
+- 可用歷史交易日：362
 
 ## 普通股 Universe 過濾摘要
 
-- total_rows：15243
-- scan_eligible_rows：1941
-- excluded_rows：13302
-- excluded_by_type：{'bond_etf': 124, 'dr': 10, 'etf': 10368, 'leveraged_inverse': 37, 'other': 74, 'preferred_stock': 2, 'warrant': 2687}
+- total_rows：15268
+- scan_eligible_rows：1920
+- excluded_rows：13348
+- excluded_by_type：{'bond_etf': 124, 'dr': 10, 'etf': 10390, 'leveraged_inverse': 37, 'other': 95, 'preferred_stock': 2, 'warrant': 2690}
 
 ## 市場概況
 
-- total_symbols：15243
-- advancers：5074
-- decliners：1152
-- unchanged：392
-- average_change_pct：11.1226
+- total_symbols：15268
+- advancers：2888
+- decliners：2962
+- unchanged：615
+- average_change_pct：0.8174
 
 ## 成交金額排行
 
-- 2330 台積電（listed）：close=2140.0 change_pct=0.9434 volume=18055407 turnover=38658130412
-- 2454 聯發科（listed）：close=3675.0 change_pct=5.7554 volume=5608936 turnover=20382947660
-- 3105 穩懋（otc）：close=577.0 change_pct=9.9048 volume=31174365 turnover=17587948941
-- 1303 南亞（listed）：close=190.0 change_pct=5.2632 volume=64491055 turnover=12107933996
-- 3189 景碩（listed）：close=391.5 change_pct=9.9719 volume=28450223 turnover=10919373841
-- 2464 盟立（listed）：close=201.0 change_pct=4.1451 volume=53907380 turnover=10603367960
-- 6213 聯茂（listed）：close=425.0 change_pct=3.6585 volume=24435217 turnover=10382599204
-- 3037 欣興（listed）：close=608.0 change_pct=9.9458 volume=16866597 turnover=10161398979
-- 2308 台達電（listed）：close=1100.0 change_pct=5.2632 volume=9169880 turnover=10013744820
-- 2383 台光電（listed）：close=3465.0 change_pct=8.7912 volume=2841580 turnover=9761351825
+- 2330 台積電（listed）：close=2175.0 change_pct=1.6355 volume=17017532 turnover=36676243106
+- 3037 欣興（listed）：close=631.0 change_pct=3.7829 volume=42997825 turnover=26525124371
+- 3105 穩懋（otc）：close=566.0 change_pct=-1.9064 volume=27715180 turnover=15528854634
+- 6488 環球晶（otc）：close=571.0 change_pct=-1.2111 volume=23332532 turnover=13788002579
+- 2454 聯發科（listed）：close=3720.0 change_pct=1.2245 volume=3383400 turnover=12451313810
+- 2464 盟立（listed）：close=203.5 change_pct=1.2438 volume=52765755 turnover=10717610029
+- 3443 創意（listed）：close=6855.0 change_pct=3.4717 volume=1539406 turnover=10296370130
+- 6285 啟碁（listed）：close=271.5 change_pct=2.4528 volume=37184055 turnover=9959432502
+- 3529 力旺（otc）：close=3980.0 change_pct=-0.1255 volume=2272401 turnover=9053332865
+- 8046 南電（listed）：close=491.0 change_pct=-1.5045 volume=17939113 turnover=8667887538
 
 ## 成交量排行
 
-- 1802 台玻（listed）：close=52.0 change_pct=4.7331 volume=98913654 turnover=5097407606
-- 1303 南亞（listed）：close=190.0 change_pct=5.2632 volume=64491055 turnover=12107933996
-- 2303 聯電（listed）：close=84.8 change_pct=3.9216 volume=54820283 turnover=4623405616
-- 2409 友達（listed）：close=21.35 change_pct=3.1401 volume=54025685 turnover=1148732319
-- 2464 盟立（listed）：close=201.0 change_pct=4.1451 volume=53907380 turnover=10603367960
-- 2313 華通（listed）：close=190.0 change_pct=8.2621 volume=51242415 turnover=9568522203
-- 3481 群創（listed）：close=31.05 change_pct=3.8462 volume=48313656 turnover=1488673056
-- 2344 華邦電（listed）：close=101.5 change_pct=5.1813 volume=48246252 turnover=4824309664
-- 6770 力積電（listed）：close=47.9 change_pct=3.0108 volume=43064870 turnover=2051487569
-- 2880 華南金（listed）：close=36.2 change_pct=0.8357 volume=42713051 turnover=1529606456
+- 3704 合勤控（listed）：close=58.8 change_pct=5.0 volume=72474248 turnover=4294539261
+- 1802 台玻（listed）：close=51.9 change_pct=-0.1923 volume=59822654 turnover=3085748079
+- 6182 合晶（otc）：close=62.1 change_pct=2.1382 volume=57899900 turnover=3632723297
+- 2464 盟立（listed）：close=203.5 change_pct=1.2438 volume=52765755 turnover=10717610029
+- 1303 南亞（listed）：close=194.0 change_pct=2.1053 volume=45350763 turnover=8601196253
+- 3037 欣興（listed）：close=631.0 change_pct=3.7829 volume=42997825 turnover=26525124371
+- 2344 華邦電（listed）：close=101.5 change_pct=0.0 volume=39034663 turnover=3896212496
+- 6285 啟碁（listed）：close=271.5 change_pct=2.4528 volume=37184055 turnover=9959432502
+- 2409 友達（listed）：close=21.5 change_pct=0.7026 volume=36691983 turnover=776366987
+- 2880 華南金（listed）：close=36.0 change_pct=-0.5525 volume=36221054 turnover=1300652452
 
 ## 漲幅排行
 
-- 7881 科明（otc）：close=50.9 change_pct=12.7353 volume=645630 turnover=32184767
-- 1519 華城（listed）：close=671.0 change_pct=10.0 volume=4545032 turnover=2980956241
-- 7822 倍利科（listed）：close=467.5 change_pct=10.0 volume=223293 turnover=102313500
-- 3324 雙鴻（otc）：close=880.0 change_pct=10.0 volume=5800228 turnover=5008922082
-- 7717 萊德光電-KY（otc）：close=748.0 change_pct=10.0 volume=357423 turnover=256391285
-- 8416 實威（otc）：close=187.0 change_pct=10.0 volume=115577 turnover=21139073
-- 8431 匯鑽科（otc）：close=51.7 change_pct=10.0 volume=1970967 turnover=99752624
-- 2033 佳大（listed）：close=85.9 change_pct=9.9872 volume=2479980 turnover=206223122
-- 6614 資拓宏宇（listed）：close=80.4 change_pct=9.9863 volume=2768312 turnover=207370215
-- 3323 加百裕（otc）：close=23.15 change_pct=9.9762 volume=548865 turnover=12593671
+- 1452 宏益（listed）：close=11.0 change_pct=10.0 volume=1471501 turnover=16028331
+- 3014 聯陽（listed）：close=148.5 change_pct=10.0 volume=8394367 turnover=1241500083
+- 3163 波若威（otc）：close=390.5 change_pct=10.0 volume=4632607 turnover=1780952641
+- 3555 博士旺（otc）：close=154.0 change_pct=10.0 volume=244526 turnover=37029147
+- 5353 台林（otc）：close=40.7 change_pct=10.0 volume=12818521 turnover=508571465
+- 6169 昱泉（otc）：close=11.0 change_pct=10.0 volume=99454 turnover=1087968
+- 6241 鑫永洋（otc）：close=28.05 change_pct=10.0 volume=603020 turnover=16588326
+- 6751 智聯服務（otc）：close=81.4 change_pct=10.0 volume=1292404 turnover=103791569
+- 7801 華芸科技（otc）：close=74.8 change_pct=10.0 volume=457776 turnover=33869599
+- 2514 龍邦（listed）：close=10.35 change_pct=9.9894 volume=392201 turnover=4059270
 
 ## 初步篩選
 
 ### limit_up
-- 1519 華城（listed）：close=671.0 change_pct=10.0 volume=4545032 turnover=2980956241
-- 2033 佳大（listed）：close=85.9 change_pct=9.9872 volume=2479980 turnover=206223122
-- 2059 川湖（listed）：close=6455.0 change_pct=9.9659 volume=311073 turnover=1953559800
-- 2321 東訊（listed）：close=36.45 change_pct=9.9548 volume=26369 turnover=955219
-- 2380 虹光（listed）：close=13.45 change_pct=9.7959 volume=570988 turnover=7405325
-- 2426 鼎元（listed）：close=57.7 change_pct=9.9048 volume=5550938 turnover=314718245
-- 2455 全新（listed）：close=284.0 change_pct=9.8646 volume=8144729 turnover=2240904964
-- 2491 吉祥全（listed）：close=26.25 change_pct=9.8326 volume=309335 turnover=7861090
-- 3014 聯陽（listed）：close=135.0 change_pct=9.7561 volume=1323475 turnover=178659903
-- 3016 嘉晶（listed）：close=78.4 change_pct=9.9579 volume=8718723 turnover=674852304
+- 1416 廣豐（listed）：close=15.1 change_pct=9.8182 volume=6472002 turnover=95315648
+- 1452 宏益（listed）：close=11.0 change_pct=10.0 volume=1471501 turnover=16028331
+- 2321 東訊（listed）：close=39.95 change_pct=9.6022 volume=22444 turnover=883435
+- 2427 三商電（listed）：close=22.65 change_pct=9.9515 volume=4049373 turnover=88876706
+- 2466 冠西電（listed）：close=450.0 change_pct=9.7561 volume=4584752 turnover=1951987729
+- 2480 敦陽科（listed）：close=232.5 change_pct=9.9291 volume=4637230 turnover=1047199745
+- 2514 龍邦（listed）：close=10.35 change_pct=9.9894 volume=392201 turnover=4059270
+- 2911 麗嬰房（listed）：close=5.07 change_pct=9.9783 volume=280019 turnover=1359727
+- 3014 聯陽（listed）：close=148.5 change_pct=10.0 volume=8394367 turnover=1241500083
+- 6214 精誠（listed）：close=237.0 change_pct=9.9768 volume=4074959 turnover=948798980
 
 ### volume_spike
-- 1256 鮮活果汁-KY（listed）：close=170.0 change_pct=2.719 volume=122129 turnover=20788473
-- 1341 富林-KY（listed）：close=63.3 change_pct=0.1582 volume=24001 turnover=1517262
-- 1418 東華（listed）：close=17.7 change_pct=0.2833 volume=42011 turnover=743037
-- 1423 利華（listed）：close=33.45 change_pct=0.0 volume=16614 turnover=548593
-- 1503 士電（listed）：close=179.0 change_pct=4.9853 volume=2062349 turnover=366026103
-- 1513 中興電（listed）：close=145.5 change_pct=3.1915 volume=4381520 turnover=635320883
-- 1514 亞力（listed）：close=79.0 change_pct=5.0532 volume=1331759 turnover=104732559
-- 1519 華城（listed）：close=671.0 change_pct=10.0 volume=4545032 turnover=2980956241
-- 1536 和大（listed）：close=47.25 change_pct=1.9417 volume=25768171 turnover=1210038271
-- 1597 直得（listed）：close=134.0 change_pct=1.5152 volume=6862194 turnover=919660559
+- 1452 宏益（listed）：close=11.0 change_pct=10.0 volume=1471501 turnover=16028331
+- 1526 日馳（listed）：close=13.65 change_pct=-3.8732 volume=171198 turnover=2356047
+- 1527 鑽全（listed）：close=27.15 change_pct=0.3697 volume=223434 turnover=6098672
+- 1536 和大（listed）：close=46.65 change_pct=-1.2698 volume=6321756 turnover=296607325
+- 1707 葡萄王（listed）：close=75.1 change_pct=0.0 volume=320975 turnover=24232993
+- 1734 杏輝（listed）：close=29.2 change_pct=5.4152 volume=650011 turnover=18506231
+- 1783 和康生（listed）：close=35.6 change_pct=0.9929 volume=69474 turnover=2471184
+- 2025 千興（listed）：close=8.89 change_pct=3.8551 volume=1211957 turnover=10759392
+- 2033 佳大（listed）：close=79.2 change_pct=-7.7998 volume=5623636 turnover=475815571
+- 2233 宇隆（listed）：close=113.0 change_pct=-6.6116 volume=3488964 turnover=410648918
 
 ### breakout_candidates
 - 無
 
 ### institutional_buy_candidates
-- 5388 中磊（listed）：close=113.0 change_pct=0.4444 volume=40983977 turnover=4527539482
-- 3706 神達（listed）：close=69.6 change_pct=0.4329 volume=8764909 turnover=611520630
-- 2317 鴻海（listed）：close=229.0 change_pct=2.6906 volume=28058390 turnover=6376592141
-- 3036 文曄（listed）：close=217.5 change_pct=-2.9018 volume=14506074 turnover=3217421109
-- 2353 宏碁（listed）：close=31.1 change_pct=6.5068 volume=38454758 turnover=1184926055
-- 2451 創見（listed）：close=301.5 change_pct=1.1745 volume=5554537 turnover=1661131816
-- 2344 華邦電（listed）：close=101.5 change_pct=5.1813 volume=48246252 turnover=4824309664
-- 3481 群創（listed）：close=31.05 change_pct=3.8462 volume=48313656 turnover=1488673056
-- 2609 陽明（listed）：close=61.0 change_pct=1.8364 volume=8881674 turnover=539387619
-- 2851 中再保（listed）：close=49.5 change_pct=-2.3669 volume=4089595 turnover=199850662
+- 2353 宏碁（listed）：close=30.65 change_pct=-1.4469 volume=32190967 turnover=1001346695
+- 2609 陽明（listed）：close=62.5 change_pct=2.459 volume=18283199 turnover=1133474735
+- 2451 創見（listed）：close=301.0 change_pct=-0.1658 volume=3159030 turnover=947732544
+- 2382 廣達（listed）：close=289.0 change_pct=-1.0274 volume=9080091 turnover=2594378802
+- 4938 和碩（listed）：close=94.5 change_pct=1.3948 volume=19016529 turnover=1811071685
+- 2409 友達（listed）：close=21.5 change_pct=0.7026 volume=36691983 turnover=776366987
+- 2344 華邦電（listed）：close=101.5 change_pct=0.0 volume=39034663 turnover=3896212496
+- 2851 中再保（listed）：close=48.7 change_pct=-1.6162 volume=1281313 turnover=62166778
+- 6770 力積電（listed）：close=47.9 change_pct=0.0 volume=21879361 turnover=1037732213
+- 3596 智易（listed）：close=205.5 change_pct=-2.1429 volume=5248887 turnover=1084642381
 
 ### margin_short_attention
-- 2801 彰銀（listed）：close=22.75 change_pct=0.0 volume=14406850 turnover=328629948
-- 2892 第一金（listed）：close=32.2 change_pct=0.0 volume=14842128 turnover=478190018
-- 3036 文曄（listed）：close=217.5 change_pct=-2.9018 volume=14506074 turnover=3217421109
-- 2542 興富發（listed）：close=37.65 change_pct=1.2097 volume=3718921 turnover=139407732
-- 2301 光寶科（listed）：close=230.0 change_pct=6.7285 volume=19322068 turnover=4441449271
-- 2344 華邦電（listed）：close=101.5 change_pct=5.1813 volume=48246252 turnover=4824309664
-- 6285 啟碁（listed）：close=265.0 change_pct=1.145 volume=22789400 turnover=6053863731
-- 3479 安勤（otc）：close=114.5 change_pct=3.1532 volume=716850 turnover=81755789
-- 4510 高鋒（otc）：close=41.75 change_pct=-0.949 volume=5862615 turnover=249383042
-- 5269 祥碩（listed）：close=1210.0 change_pct=-0.4115 volume=953855 turnover=1149741390
+- 1802 台玻（listed）：close=51.9 change_pct=-0.1923 volume=59822654 turnover=3085748079
+- 6488 環球晶（otc）：close=571.0 change_pct=-1.2111 volume=23332532 turnover=13788002579
+- 2471 資通（listed）：close=100.5 change_pct=9.4771 volume=20869787 turnover=2059482017
+- 1303 南亞（listed）：close=194.0 change_pct=2.1053 volume=45350763 turnover=8601196253
+- 3704 合勤控（listed）：close=58.8 change_pct=5.0 volume=72474248 turnover=4294539261
+- 2485 兆赫（listed）：close=33.2 change_pct=-1.1905 volume=11858198 turnover=401171452
+- 5353 台林（otc）：close=40.7 change_pct=10.0 volume=12818521 turnover=508571465
+- 6697 東捷資訊（otc）：close=78.7 change_pct=9.9162 volume=3989307 turnover=310149365
+- 6148 驊宏資（otc）：close=43.0 change_pct=6.1728 volume=12923069 turnover=550809896
+- 7767 仁大資訊（otc）：close=94.0 change_pct=9.9415 volume=3504028 turnover=324167971
 
 ### mops_event_candidates
-- 4958 臻鼎-KY（listed）：close=270.5 change_pct=4.6422 volume=30302509 turnover=8119942904
-- 6768 志強-KY（listed）：close=59.0 change_pct=0.6826 volume=52593 turnover=3111205
-- 7823 奧義賽博-KY創（listed）：close=149.5 change_pct=9.9265 volume=1707770 turnover=249979474
-- 5215 科嘉-KY（listed）：close=29.5 change_pct=2.0761 volume=6238 turnover=184217
-- 9924 福興（listed）：close=37.85 change_pct=0.6649 volume=19930 turnover=750971
-- 3290 東浦（otc）：close=42.2 change_pct=0.8363 volume=74522 turnover=3131474
-- 6464 台數科（listed）：close=74.8 change_pct=-0.1335 volume=5087 turnover=379857
-- 2356 英業達（listed）：close=41.5 change_pct=2.091 volume=8657153 turnover=360321455
-- 6143 振曜（otc）：close=73.9 change_pct=4.9716 volume=547449 turnover=40190881
-- 5288 豐祥-KY（listed）：close=196.5 change_pct=6.5041 volume=612031 turnover=117594567
+- 1591 駿吉-KY（otc）：close=44.7 change_pct=4.1958 volume=657932 turnover=29384702
+- 5215 科嘉-KY（listed）：close=29.6 change_pct=0.339 volume=20746 turnover=609905
+- 2323 中環（listed）：close=10.6 change_pct=-0.9346 volume=4004783 turnover=42785871
+- 4958 臻鼎-KY（listed）：close=269.5 change_pct=-0.3697 volume=13217172 turnover=3487601188
+- 2520 冠德（listed）：close=30.5 change_pct=1.3289 volume=455684 turnover=13853531
+- 5285 界霖（listed）：close=66.2 change_pct=5.0794 volume=764635 turnover=50020522
+- 2610 華航（listed）：close=21.15 change_pct=2.4213 volume=15474386 turnover=324421834
+- 1558 伸興（listed）：close=102.0 change_pct=0.9901 volume=32154 turnover=3273982
+- 2524 京城（listed）：close=29.15 change_pct=-0.8503 volume=29572 turnover=864487
+- 2612 中航（listed）：close=55.0 change_pct=4.1667 volume=325714 turnover=17844961
 
 ### revenue_financial_candidates
 - 無
@@ -134,75 +134,82 @@
 
 ## Qullamaggie-style 動能掃描
 
-- 市場狀態：neutral
-- 市場分數：8
+- 市場狀態：risk_off
+- 市場分數：0
 
 ### breakout
 - 無
 
 ### episodic_pivot
-- 5536 聖暉*（otc）：close=783.0 change_pct=5.8108 volume=1689925 turnover=1312930018
-- 5288 豐祥-KY（listed）：close=196.5 change_pct=6.5041 volume=612031 turnover=117594567
+- 6706 惠特（listed）：close=112.0 change_pct=9.8039 volume=4031843 turnover=447150133
+- 6870 騰雲*（otc）：close=136.0 change_pct=9.2369 volume=4042741 turnover=536961873
+- 6843 進典（otc）：close=42.0 change_pct=5.0 volume=80020 turnover=3268458
+- 6923 中台（listed）：close=70.4 change_pct=8.4746 volume=208323 turnover=14430758
+- 2911 麗嬰房（listed）：close=5.07 change_pct=9.9783 volume=280019 turnover=1359727
+- 4943 康控-KY（listed）：close=5.55 change_pct=4.3233 volume=40909 turnover=221090
+- 2491 吉祥全（listed）：close=28.05 change_pct=6.8571 volume=1409747 turnover=40014156
+- 5288 豐祥-KY（listed）：close=213.5 change_pct=8.6514 volume=898738 turnover=186253654
 
 ### anticipation
-- 2412 中華電（listed）：close=172.0 change_pct=1.7751 volume=12552805 turnover=2149546458
-- 2207 和泰車（listed）：close=571.0 change_pct=0.5282 volume=183840 turnover=104870061
-- 2603 長榮（listed）：close=261.0 change_pct=2.1526 volume=4215609 turnover=1095310087
-- 9939 宏全（listed）：close=134.0 change_pct=-1.107 volume=2117634 turnover=283127691
-- 2474 可成（listed）：close=200.5 change_pct=0.0 volume=4246392 turnover=844015233
-- 2480 敦陽科（listed）：close=211.5 change_pct=5.2239 volume=1754179 turnover=365561656
-- 3227 原相（otc）：close=202.5 change_pct=-0.2463 volume=1907162 turnover=382822817
-- 3293 鈊象（otc）：close=818.0 change_pct=2.8931 volume=822339 turnover=669185876
-- 4105 東洋（otc）：close=91.3 change_pct=-0.6529 volume=1156736 turnover=105140629
+- 2474 可成（listed）：close=204.5 change_pct=1.995 volume=4515364 turnover=912447075
+- 2603 長榮（listed）：close=269.5 change_pct=3.2567 volume=12510630 turnover=3357340969
+- 2207 和泰車（listed）：close=570.0 change_pct=-0.1751 volume=237892 turnover=136180615
+- 2006 東和鋼鐵（listed）：close=91.3 change_pct=2.5843 volume=1993310 turnover=180817801
+- 2385 群光（listed）：close=103.0 change_pct=2.4876 volume=4067874 turnover=414984349
+- 6199 天品（otc）：close=191.0 change_pct=0.0 volume=8090106 turnover=1552229547
+- 2453 凌群（listed）：close=66.8 change_pct=7.3955 volume=6786785 turnover=448414197
+- 2618 長榮航（listed）：close=47.5 change_pct=3.2609 volume=20152426 turnover=951418864
+- 3227 原相（otc）：close=203.5 change_pct=0.4938 volume=2066476 turnover=417115755
+- 3293 鈊象（otc）：close=812.0 change_pct=-0.7335 volume=604936 turnover=494193457
 
 ### extended_watch
-- 2033 佳大（listed）：close=85.9 change_pct=9.9872 volume=2479980 turnover=206223122
-- 6146 耕興（otc）：close=221.5 change_pct=7.2639 volume=739672 turnover=161299173
-- 1229 聯華（listed）：close=43.0 change_pct=0.4673 volume=3013758 turnover=129164934
-- 9935 慶豐富（listed）：close=22.25 change_pct=1.3667 volume=1208449 turnover=26633394
-- 2254 巨鎧精密-創（listed）：close=144.0 change_pct=2.1277 volume=2926059 turnover=418375278
-- 6199 天品（otc）：close=191.0 change_pct=0.2625 volume=9692823 turnover=1859505642
-- 6561 是方（otc）：close=392.5 change_pct=4.1114 volume=375737 turnover=147829142
-- 4744 皇將（otc）：close=34.55 change_pct=2.5223 volume=2399902 turnover=82082193
-- 1414 東和（listed）：close=19.35 change_pct=1.8421 volume=318263 turnover=6100123
-- 1259 安心（otc）：close=77.0 change_pct=8.1461 volume=108974 turnover=8105317
+- 2412 中華電（listed）：close=175.0 change_pct=1.7442 volume=14572096 turnover=2531023252
+- 1229 聯華（listed）：close=43.5 change_pct=1.1628 volume=2504718 turnover=107571337
+- 4953 緯致（otc）：close=134.0 change_pct=9.8361 volume=5540628 turnover=724743543
+- 5353 台林（otc）：close=40.7 change_pct=10.0 volume=12818521 turnover=508571465
+- 6146 耕興（otc）：close=236.5 change_pct=6.772 volume=3044601 turnover=711435057
+- 2480 敦陽科（listed）：close=232.5 change_pct=9.9291 volume=4637230 turnover=1047199745
+- 2254 巨鎧精密-創（listed）：close=144.5 change_pct=0.3472 volume=2570099 turnover=371175877
+- 3029 零壹（listed）：close=184.5 change_pct=8.2111 volume=28278463 turnover=5096751622
+- 6811 宏碁資訊（otc）：close=316.0 change_pct=7.483 volume=5832473 turnover=1811675116
+- 2609 陽明（listed）：close=62.5 change_pct=2.459 volume=18283199 turnover=1133474735
 
 ### failed_breakout
-- 4540 全球傳動（listed）：close=75.1 change_pct=4.4506 volume=41606039 turnover=3159118275
-- 5007 三星（listed）：close=57.8 change_pct=3.0303 volume=823741 turnover=46664099
-- 6753 龍德造船（listed）：close=136.5 change_pct=3.4091 volume=2947693 turnover=404339517
-- 5548 安倉（otc）：close=22.9 change_pct=0.6593 volume=100896 turnover=2304437
-- 4174 浩鼎（otc）：close=171.5 change_pct=-2.5568 volume=5657987 turnover=977422852
-- 4108 懷特（listed）：close=12.6 change_pct=2.8571 volume=3299828 turnover=42069064
-- 5353 台林（otc）：close=37.0 change_pct=-3.268 volume=12252907 turnover=467348261
-- 3259 鑫創（otc）：close=13.35 change_pct=0.0 volume=559680 turnover=8039075
-- 4160 訊聯基因（otc）：close=38.95 change_pct=-6.1446 volume=566359 turnover=22391059
-- 1784 訊聯（otc）：close=55.6 change_pct=-7.1786 volume=1167510 turnover=65835203
+- 6561 是方（otc）：close=403.5 change_pct=2.8025 volume=592157 turnover=239488903
+- 6579 研揚（listed）：close=170.5 change_pct=1.4881 volume=1048364 turnover=179608461
+- 8099 大世科（otc）：close=211.0 change_pct=7.9284 volume=10481583 turnover=2152827106
+- 3704 合勤控（listed）：close=58.8 change_pct=5.0 volume=72474248 turnover=4294539261
+- 9935 慶豐富（listed）：close=22.3 change_pct=0.2247 volume=887175 turnover=19865790
+- 6733 博晟生醫（otc）：close=29.9 change_pct=2.0478 volume=1837968 turnover=55421721
+- 6416 瑞祺電通（listed）：close=220.5 change_pct=5.7554 volume=24702865 turnover=5507701521
+- 8050 廣積（otc）：close=78.0 change_pct=-0.6369 volume=18365897 turnover=1448390115
+- 2397 友通（listed）：close=70.3 change_pct=-1.5406 volume=1320739 turnover=93650187
+- 2033 佳大（listed）：close=79.2 change_pct=-7.7998 volume=5623636 turnover=475815571
 
 ### insufficient_data
-- 7823 奧義賽博-KY創（listed）：close=149.5 change_pct=9.9265 volume=1707770 turnover=249979474
-- 5388 中磊（listed）：close=113.0 change_pct=0.4444 volume=40983977 turnover=4527539482
-- 2618 長榮航（listed）：close=46.0 change_pct=0.2179 volume=11966520 turnover=549387458
-- 3685 元創精密（otc）：close=38.35 change_pct=0.1305 volume=4330235 turnover=165592659
-- 4502 健信（otc）：close=16.15 change_pct=0.0 volume=5140 turnover=81578
-- 5903 全家（otc）：close=190.5 change_pct=0.0 volume=11174 turnover=2123087
-- 6782 視陽（listed）：close=346.5 change_pct=-0.8584 volume=447150 turnover=153443975
-- 9933 中鼎（listed）：close=58.2 change_pct=1.0417 volume=3467526 turnover=201598728
-- 6446 藥華藥（listed）：close=1460.0 change_pct=1.0381 volume=1978834 turnover=2867484530
-- 6811 宏碁資訊（otc）：close=294.0 change_pct=7.1038 volume=2707638 turnover=773560457
+- 9917 中保科（listed）：close=110.5 change_pct=3.271 volume=967864 turnover=105316719
+- 3045 台灣大（listed）：close=129.0 change_pct=2.381 volume=7072730 turnover=906555249
+- 4502 健信（otc）：close=16.2 change_pct=0.3096 volume=8000 turnover=129100
+- 2451 創見（listed）：close=301.0 change_pct=-0.1658 volume=3159030 turnover=947732544
+- 2347 聯強（listed）：close=75.1 change_pct=1.3495 volume=14529374 turnover=1059918877
+- 8426 紅木-KY（otc）：close=24.05 change_pct=0.0 volume=9000 turnover=216350
+- 7760 享溫馨（listed）：close=33.6 change_pct=0.2985 volume=757577 turnover=25379076
+- 6516 勤崴國際（otc）：close=61.0 change_pct=3.7415 volume=230872 turnover=13974428
+- 4173 久裕（otc）：close=18.4 change_pct=-0.271 volume=8476 turnover=155485
+- 1264 德麥（otc）：close=257.0 change_pct=0.7843 volume=11855 turnover=3042550
 
 ### top_candidates
 
-- 5536 聖暉*（otc）：close=783.0 change_pct=5.8108 volume=1689925 turnover=1312930018
-- 5288 豐祥-KY（listed）：close=196.5 change_pct=6.5041 volume=612031 turnover=117594567
-- 2412 中華電（listed）：close=172.0 change_pct=1.7751 volume=12552805 turnover=2149546458
-- 2207 和泰車（listed）：close=571.0 change_pct=0.5282 volume=183840 turnover=104870061
-- 2603 長榮（listed）：close=261.0 change_pct=2.1526 volume=4215609 turnover=1095310087
-- 9939 宏全（listed）：close=134.0 change_pct=-1.107 volume=2117634 turnover=283127691
-- 2474 可成（listed）：close=200.5 change_pct=0.0 volume=4246392 turnover=844015233
-- 2480 敦陽科（listed）：close=211.5 change_pct=5.2239 volume=1754179 turnover=365561656
-- 3227 原相（otc）：close=202.5 change_pct=-0.2463 volume=1907162 turnover=382822817
-- 3293 鈊象（otc）：close=818.0 change_pct=2.8931 volume=822339 turnover=669185876
+- 6706 惠特（listed）：close=112.0 change_pct=9.8039 volume=4031843 turnover=447150133
+- 6870 騰雲*（otc）：close=136.0 change_pct=9.2369 volume=4042741 turnover=536961873
+- 6843 進典（otc）：close=42.0 change_pct=5.0 volume=80020 turnover=3268458
+- 6923 中台（listed）：close=70.4 change_pct=8.4746 volume=208323 turnover=14430758
+- 2911 麗嬰房（listed）：close=5.07 change_pct=9.9783 volume=280019 turnover=1359727
+- 4943 康控-KY（listed）：close=5.55 change_pct=4.3233 volume=40909 turnover=221090
+- 2491 吉祥全（listed）：close=28.05 change_pct=6.8571 volume=1409747 turnover=40014156
+- 5288 豐祥-KY（listed）：close=213.5 change_pct=8.6514 volume=898738 turnover=186253654
+- 2474 可成（listed）：close=204.5 change_pct=1.995 volume=4515364 turnover=912447075
+- 2603 長榮（listed）：close=269.5 change_pct=3.2567 volume=12510630 turnover=3357340969
 
 ## 缺少的資料段落
 
