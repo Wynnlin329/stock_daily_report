@@ -1,40 +1,40 @@
-# ChatGPT Daily Qullamaggie Source: 2026-12-31
+# ChatGPT Daily Qullamaggie Source: 2027-01-01
 
 本資料包僅供 ChatGPT 排程研究與人工複核，不構成交易建議。
 
 ## 資料日期與 Freshness
-- data_freshness: {'report_date': '2026-12-31', 'as_of_date': '2026-12-30', 'market_data_date': '2026-12-30', 'expected_market_data_date': '2026-12-30', 'latest_market_data_date': '2026-12-30', 'is_latest_trading_data_current': True, 'reason': 'Latest trading data is current'}
+- data_freshness: {'report_date': '2027-01-01', 'as_of_date': '2026-12-31', 'market_data_date': '2026-12-31', 'expected_market_data_date': '2026-12-31', 'latest_market_data_date': '2026-12-31', 'is_latest_trading_data_current': True, 'reason': 'Latest trading data is current'}
 
 ## Scan Readiness
 - scan_readiness: {'can_run_technical_scan': True, 'can_run_qullamaggie_scan': True, 'can_generate_new_paper_trade_candidate': True, 'can_use_institutional_confirmation': True, 'can_use_margin_short_risk': True, 'can_use_mops_catalyst': True, 'reasons': []}
 
 ## Qullamaggie Market Regime
-- market_regime: {'status': 'risk_off', 'score': 0, 'reasons': ['benchmark regime=risk_off'], 'risk_notes': [], 'metrics': {'listed': {'close': 39075.91, 'ma20': 38632.943, 'ma50': 40977.468, 'return_20d_pct': -4.97}, 'otc': {'close': 299.96, 'ma20': 300.445, 'ma50': 321.226, 'return_20d_pct': -1.0327}}}
+- market_regime: {'status': 'neutral', 'score': 8, 'reasons': ['benchmark regime=neutral'], 'risk_notes': [], 'metrics': {'listed': {'close': 38835.27, 'ma20': 38497.7045, 'ma50': 40811.9482, 'return_20d_pct': -6.5112}, 'otc': {'close': 302.22, 'ma20': 299.683, 'ma50': 319.2652, 'return_20d_pct': -4.8006}}}
 
 ## Setup Counts
-- setup_counts: {'breakout': 0, 'episodic_pivot': 8, 'anticipation': 10, 'extended_watch': 50, 'failed_breakout': 17, 'insufficient_data': 50}
+- setup_counts: {'breakout': 0, 'episodic_pivot': 11, 'anticipation': 11, 'extended_watch': 50, 'failed_breakout': 18, 'insufficient_data': 50}
 
 ## Top Candidates
-- 6706 惠特 setup=episodic_pivot score=100
-- 6870 騰雲* setup=episodic_pivot score=100
-- 6843 進典 setup=episodic_pivot score=100
-- 6923 中台 setup=episodic_pivot score=100
+- 3596 智易 setup=episodic_pivot score=100
+- 6588 東典光電 setup=episodic_pivot score=100
+- 4147 中裕 setup=episodic_pivot score=100
+- 6139 亞翔 setup=episodic_pivot score=100
+- 6488 環球晶 setup=episodic_pivot score=100
+- 6142 友勁 setup=episodic_pivot score=100
+- 7723 築間 setup=episodic_pivot score=100
+- 3311 閎暉 setup=episodic_pivot score=100
+- 2482 連宇 setup=episodic_pivot score=100
+- 8487 愛爾達-創 setup=episodic_pivot score=100
 - 2911 麗嬰房 setup=episodic_pivot score=100
-- 4943 康控-KY setup=episodic_pivot score=100
-- 2491 吉祥全 setup=episodic_pivot score=100
-- 5288 豐祥-KY setup=episodic_pivot score=100
-- 2474 可成 setup=anticipation score=75
-- 2603 長榮 setup=anticipation score=65
-- 2207 和泰車 setup=anticipation score=60
-- 2006 東和鋼鐵 setup=anticipation score=60
-- 2385 群光 setup=anticipation score=60
-- 6199 天品 setup=anticipation score=55
-- 2453 凌群 setup=anticipation score=55
-- 2618 長榮航 setup=anticipation score=55
-- 3227 原相 setup=anticipation score=55
-- 3293 鈊象 setup=anticipation score=50
-- 2412 中華電 setup=extended_watch score=75
-- 1229 聯華 setup=extended_watch score=75
+- 2474 可成 setup=anticipation score=83
+- 1476 儒鴻 setup=anticipation score=78
+- 2603 長榮 setup=anticipation score=78
+- 2412 中華電 setup=anticipation score=73
+- 2207 和泰車 setup=anticipation score=73
+- 4105 東洋 setup=anticipation score=73
+- 3227 原相 setup=anticipation score=73
+- 2618 長榮航 setup=anticipation score=68
+- 6199 天品 setup=anticipation score=63
 
 ## Paper Trading Decision Gate
 - gate: {'can_create_new_simulated_buy_candidate': True, 'reason': [], 'allowed_actions': ['可產生資料狀態報告', '可產生候選股研究清單', '可更新觀察名單', '可做 MOPS 事件人工複核'], 'blocked_actions': []}

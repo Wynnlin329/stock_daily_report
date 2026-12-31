@@ -1,82 +1,82 @@
-# ChatGPT Weekly Qullamaggie Source: 2026-12-30
+# ChatGPT Weekly Qullamaggie Source: 2026-12-31
 
 本資料包僅供 ChatGPT 排程週度複盤與觀察名單研究，不構成交易建議。
 
 ## 本週資料日期
-- dates: ['2026-12-23', '2026-12-24', '2026-12-28', '2026-12-29', '2026-12-30']
+- dates: ['2026-12-24', '2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31']
 
 ## 缺失日期
 - missing_dates: []
 
 ## 本週 Setup 統計
-- counts: {'breakout': 0, 'episodic_pivot': 31, 'anticipation': 42, 'extended_watch': 250, 'failed_breakout': 78, 'insufficient_data': 250}
+- counts: {'breakout': 0, 'episodic_pivot': 30, 'anticipation': 44, 'extended_watch': 250, 'failed_breakout': 81, 'insufficient_data': 250}
 
 ## 重複出現候選
-- 1229 聯華 setup=extended_watch score=75
-- 2412 中華電 setup=extended_watch score=75
-- 3227 原相 setup=anticipation score=55
-- 6199 天品 setup=anticipation score=55
-- 9939 宏全 setup=anticipation score=68
-- 2207 和泰車 setup=anticipation score=60
-- 2254 巨鎧精密-創 setup=extended_watch score=65
-- 6561 是方 setup=failed_breakout score=65
-- 6470 宇智 setup=extended_watch score=50
-- 4174 浩鼎 setup=failed_breakout score=63
-- 5353 台林 setup=extended_watch score=70
-- 6733 博晟生醫 setup=failed_breakout score=55
-- 2474 可成 setup=anticipation score=75
+- 2412 中華電 setup=anticipation score=73
+- 1229 聯華 setup=extended_watch score=78
+- 2474 可成 setup=anticipation score=83
+- 3227 原相 setup=anticipation score=73
+- 6199 天品 setup=anticipation score=63
+- 6416 瑞祺電通 setup=failed_breakout score=53
 - 4160 訊聯基因 setup=extended_watch score=50
-- 6416 瑞祺電通 setup=failed_breakout score=50
-- 3293 鈊象 setup=anticipation score=50
-- 4105 東洋 setup=anticipation score=58
-- 5388 中磊 setup=extended_watch score=65
-- 2379 瑞昱 setup=extended_watch score=63
-- 3596 智易 setup=failed_breakout score=60
+- 2207 和泰車 setup=anticipation score=73
+- 8937 合騏* setup=failed_breakout score=48
+- 5353 台林 setup=extended_watch score=63
+- 2751 王座 setup=extended_watch score=68
+- 2380 虹光 setup=extended_watch score=58
+- 9939 宏全 setup=anticipation score=68
+- 2254 巨鎧精密-創 setup=extended_watch score=65
+- 5388 中磊 setup=extended_watch score=63
+- 4174 浩鼎 setup=failed_breakout score=63
+- 1110 東泥 setup=extended_watch score=58
+- 7765 中華資安 setup=extended_watch score=63
+- 8272 全景軟體 setup=extended_watch score=63
+- 6170 統振 setup=extended_watch score=73
 
 ## 本週 Breakout / Failed Breakout
 - 無
-- 6183 關貿 setup=failed_breakout score=55
-- 2645 長榮航太 setup=failed_breakout score=55
-- 2451 創見 setup=failed_breakout score=55
-- 5489 彩富 setup=failed_breakout score=55
-- 4726 永昕 setup=failed_breakout score=55
-- 1294 漢田生技 setup=failed_breakout score=55
-- 6752 叡揚 setup=failed_breakout score=50
-- 4561 健椿 setup=failed_breakout score=50
-- 5490 同亨 setup=failed_breakout score=45
-- 5410 國眾 setup=failed_breakout score=45
-- 4162 智擎 setup=failed_breakout score=45
-- 6245 立端 setup=failed_breakout score=40
-- 7710 東擎科技 setup=failed_breakout score=35
-- 5403 中菲 setup=failed_breakout score=30
-- 6938 藍新資訊 setup=failed_breakout score=15
 - 6214 精誠 setup=failed_breakout score=65
 - 3023 信邦 setup=failed_breakout score=60
 - 6446 藥華藥 setup=failed_breakout score=55
 - 7819 精誠金融 setup=failed_breakout score=55
 - 4744 皇將 setup=failed_breakout score=55
+- 3596 智易 setup=failed_breakout score=50
+- 8234 新漢 setup=failed_breakout score=50
+- 6794 向榮生技 setup=failed_breakout score=50
+- 8477 創業家 setup=failed_breakout score=50
+- 6416 瑞祺電通 setup=failed_breakout score=45
+- 7714 創泓科技 setup=failed_breakout score=45
+- 6423 億而得 setup=failed_breakout score=45
+- 6231 系微 setup=failed_breakout score=45
+- 2321 東訊 setup=failed_breakout score=45
+- 4168 醣聯 setup=failed_breakout score=45
+- 6690 安碁資訊 setup=failed_breakout score=40
+- 6752 叡揚 setup=failed_breakout score=40
+- 7547 碩網 setup=failed_breakout score=40
+- 6662 樂斯科 setup=failed_breakout score=40
+- 5203 訊連 setup=failed_breakout score=35
 
 ## 下週 Watchlist Candidates
-- 1229 聯華 setup=extended_watch score=75
-- 2412 中華電 setup=extended_watch score=75
-- 3227 原相 setup=anticipation score=55
-- 6199 天品 setup=anticipation score=55
-- 9939 宏全 setup=anticipation score=68
-- 2207 和泰車 setup=anticipation score=60
-- 2254 巨鎧精密-創 setup=extended_watch score=65
-- 6561 是方 setup=failed_breakout score=65
-- 6470 宇智 setup=extended_watch score=50
-- 4174 浩鼎 setup=failed_breakout score=63
-- 5353 台林 setup=extended_watch score=70
-- 6733 博晟生醫 setup=failed_breakout score=55
-- 2474 可成 setup=anticipation score=75
+- 2412 中華電 setup=anticipation score=73
+- 1229 聯華 setup=extended_watch score=78
+- 2474 可成 setup=anticipation score=83
+- 3227 原相 setup=anticipation score=73
+- 6199 天品 setup=anticipation score=63
+- 6416 瑞祺電通 setup=failed_breakout score=53
 - 4160 訊聯基因 setup=extended_watch score=50
-- 6416 瑞祺電通 setup=failed_breakout score=50
-- 3293 鈊象 setup=anticipation score=50
-- 4105 東洋 setup=anticipation score=58
-- 5388 中磊 setup=extended_watch score=65
-- 2379 瑞昱 setup=extended_watch score=63
-- 3596 智易 setup=failed_breakout score=60
+- 2207 和泰車 setup=anticipation score=73
+- 8937 合騏* setup=failed_breakout score=48
+- 5353 台林 setup=extended_watch score=63
+- 2751 王座 setup=extended_watch score=68
+- 2380 虹光 setup=extended_watch score=58
+- 9939 宏全 setup=anticipation score=68
+- 2254 巨鎧精密-創 setup=extended_watch score=65
+- 5388 中磊 setup=extended_watch score=63
+- 4174 浩鼎 setup=failed_breakout score=63
+- 1110 東泥 setup=extended_watch score=58
+- 7765 中華資安 setup=extended_watch score=63
+- 8272 全景軟體 setup=extended_watch score=63
+- 6170 統振 setup=extended_watch score=73
 
 ## Weekly Review Gate
 - gate: {'can_generate_weekly_review': True, 'reason': []}
